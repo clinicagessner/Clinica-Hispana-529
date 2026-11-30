@@ -15,6 +15,8 @@ Español antes que inglés y, a igualdad, más impresiones primero. Las indexada
 
 ## Tanda 104 — cambios del 2026-11-27 (limpieza §9)  📨 ENVIADA 30/11/2026
 
+- [ ] https://www.clinica529.com/blog/prediabetes-glucosa-ayunas-a1c-como-frenarla  — cambiada 2026-11-30 (post del blog semanal)
+- [ ] https://www.clinica529.com/en/blog/prediabetes-glucosa-ayunas-a1c-como-frenarla  — cambiada 2026-11-30 (post del blog semanal)
 - [ ] https://www.clinica529.com/services/ginecologia  — cambiada 2026-11-27
 - [ ] https://www.clinica529.com/en/services/ginecologia  — cambiada 2026-11-27
 - [ ] https://www.clinica529.com/services/salud-hombre  — cambiada 2026-11-27
@@ -23,8 +25,6 @@ Español antes que inglés y, a igualdad, más impresiones primero. Las indexada
 - [ ] https://www.clinica529.com/en/services/examenes-sangre  — cambiada 2026-11-27
 - [ ] https://www.clinica529.com/services/infecciones-urinarias  — cambiada 2026-11-27
 - [ ] https://www.clinica529.com/en/services/infecciones-urinarias  — cambiada 2026-11-27
-- [ ] https://www.clinica529.com/services/prueba-strep  — cambiada 2026-11-27
-- [ ] https://www.clinica529.com/en/services/prueba-strep  — cambiada 2026-11-27
 
 ## Tanda 105 — cambios del 2026-11-27 (limpieza §9)
 
@@ -43,6 +43,11 @@ Español antes que inglés y, a igualdad, más impresiones primero. Las indexada
 - [ ] https://www.clinica529.com/en/blog/ardor-al-orinar-causas-que-se-revisa-consulta  — cambiada 2026-11-27
 - [ ] https://www.clinica529.com/blog/salud-hombre-houston-chequeos-preventivos  — cambiada 2026-11-27
 - [ ] https://www.clinica529.com/en/blog/salud-hombre-houston-chequeos-preventivos  — cambiada 2026-11-27
+
+## Tanda 109 — cambios del 2026-11-30 (devueltas de la tanda de hoy por el post del blog semanal)
+
+- [ ] https://www.clinica529.com/services/prueba-strep  — cambiada 2026-11-30
+- [ ] https://www.clinica529.com/en/services/prueba-strep  — cambiada 2026-11-30
 
 ## Tanda 107
 
