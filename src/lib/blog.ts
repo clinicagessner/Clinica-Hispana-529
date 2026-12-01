@@ -77,6 +77,14 @@ export const POST_SERVICES: Record<string, string[]> = {
   "bienvenidos-clinica-hispana-familiar-529": ["suturas-heridas", "unas-encarnadas", "alergias"],
   "salud-hombre-houston-chequeos-preventivos": ["salud-hombre", "infecciones-urinarias", "electrocardiograma"],
   "gripe-o-covid-prueba-rapida-dia-sintomas": ["enfermedades-respiratorias", "prueba-strep", "vacunas"],
+  "absceso-nacido-piel-por-que-no-apretarlo": ["drenaje-abscesos", "curacion-heridas", "cirugias-menores"],
+  "ardor-al-orinar-causas-que-se-revisa-consulta": ["infecciones-urinarias", "salud-hombre", "ginecologia"],
+  "chequeo-ginecologico-anual-que-incluye-como-prepararse": ["ginecologia", "anticonceptivos", "ultrasonido"],
+  "clinica-para-ninos-cerca-de-mi-consulta-o-urgencias": ["examen-fisico-escolar", "prueba-strep", "examen-heces"],
+  "examen-prostata-psa-edad-resultado": ["salud-hombre", "examenes-sangre", "infecciones-urinarias"],
+  "prediabetes-glucosa-ayunas-a1c-como-frenarla": ["condiciones-cronicas", "examenes-sangre", "tiroides"],
+  "presion-alta-sin-sintomas-asesina-silenciosa": ["condiciones-cronicas", "electrocardiograma", "farmacia"],
+  "que-ultrasonido-necesito-guia-segun-sintoma": ["ultrasonido", "prueba-embarazo", "tiroides"],
 };
 
 export function getPostsForService(serviceSlug: string, locale: string = "es"): BlogPost[] {
