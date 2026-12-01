@@ -6,25 +6,12 @@ poner `✅ PEDIDA dd/mm/aaaa` en su encabezado. Límite: 10 peticiones al día p
 Propiedad: `https://www.clinica529.com/`, cuenta **clinicafamiliar529@gmail.com**.
 
 <!-- tandas:auto -->
-**Estado (actualizado 2026-11-30; URL Inspection API, datos de hoy 2026-11-30):** 73 de 100 URLs del sitemap indexadas · 27 sin indexar (14 descubierta sin indexar · 7 rastreada sin indexar · 6 desconocida).
+**Estado (actualizado 2026-12-01; URL Inspection API, datos ANTIGUOS del 2026-11-30: antiguos (2026-11-30): --sin-fetch):** 73 de 102 URLs del sitemap indexadas · 29 sin indexar (14 descubierta sin indexar · 7 rastreada sin indexar · 6 desconocida · 2 sin datos).
 
 **Orden** (`playbook/toolkit/indexacion-tandas.py`): primero las 11 páginas cambiadas en git después del último rastreo de Google y no pedidas desde el cambio; después las 8 no indexadas no pedidas en los últimos 14 días.
 Español antes que inglés y, a igualdad, más impresiones primero. Las indexadas sin cambios no entran; las tandas fijas (`📨 ENVIADA`, "cambios del …") van primero tal cual y las `✅ PEDIDA` pasan al historial.
-1 no indexadas pedidas hace menos de 14 días quedan fuera hasta que se cumpla el plazo (la primera vuelve el 2026-12-12).
+7 no indexadas pedidas hace menos de 14 días quedan fuera hasta que se cumpla el plazo (la primera vuelve el 2026-12-12).
 <!-- /tandas:auto -->
-
-## Tanda 104 — cambios del 2026-11-27 (limpieza §9)  📨 ENVIADA 30/11/2026
-
-- [ ] https://www.clinica529.com/blog/prediabetes-glucosa-ayunas-a1c-como-frenarla  — cambiada 2026-11-30 (post del blog semanal)
-- [ ] https://www.clinica529.com/en/blog/prediabetes-glucosa-ayunas-a1c-como-frenarla  — cambiada 2026-11-30 (post del blog semanal)
-- [ ] https://www.clinica529.com/services/ginecologia  — cambiada 2026-11-27
-- [ ] https://www.clinica529.com/en/services/ginecologia  — cambiada 2026-11-27
-- [ ] https://www.clinica529.com/services/salud-hombre  — cambiada 2026-11-27
-- [ ] https://www.clinica529.com/en/services/salud-hombre  — cambiada 2026-11-27
-- [ ] https://www.clinica529.com/services/examenes-sangre  — cambiada 2026-11-27
-- [ ] https://www.clinica529.com/en/services/examenes-sangre  — cambiada 2026-11-27
-- [ ] https://www.clinica529.com/services/infecciones-urinarias  — cambiada 2026-11-27
-- [ ] https://www.clinica529.com/en/services/infecciones-urinarias  — cambiada 2026-11-27
 
 ## Tanda 105 — cambios del 2026-11-27 (limpieza §9)
 
@@ -49,7 +36,7 @@ Español antes que inglés y, a igualdad, más impresiones primero. Las indexada
 - [ ] https://www.clinica529.com/services/prueba-strep  — cambiada 2026-11-30
 - [ ] https://www.clinica529.com/en/services/prueba-strep  — cambiada 2026-11-30
 
-## Tanda 107
+## Tanda 110
 
 - [ ] https://www.clinica529.com/services/curacion-heridas  — cambiada 2026-10-06 · rastreada 2026-07-20 · rastreada sin indexar · 40 impr.
 - [ ] https://www.clinica529.com/services/cirugias-menores  — cambiada 2026-10-06 · desconocida · 28 impr.
@@ -62,7 +49,7 @@ Español antes que inglés y, a igualdad, más impresiones primero. Las indexada
 - [ ] https://www.clinica529.com/en/services/suturas-heridas  — cambiada 2026-10-06 · rastreada 2026-07-20 · rastreada sin indexar · 8 impr.
 - [ ] https://www.clinica529.com/en/services/tiroides  — cambiada 2026-10-06 · descubierta sin indexar · 4 impr.
 
-## Tanda 108
+## Tanda 111
 
 - [ ] https://www.clinica529.com/en/blog/laboratorio-clinico-houston-analisis-sangre  — cambiada 2026-10-06 · descubierta sin indexar · 0 impr.
 - [ ] https://www.clinica529.com/services/examen-alcohol-drogas  — cambiada 2026-10-06 · desconocida · pedida 2026-10-13 · 64 impr.
@@ -287,3 +274,16 @@ Español antes que inglés y, a igualdad, más impresiones primero. Las indexada
 - [x] https://www.clinica529.com/en/services/condiciones-cronicas  — cambiada 2026-11-27
 - [x] https://www.clinica529.com/services/enfermedades-respiratorias  — cambiada 2026-11-27
 - [x] https://www.clinica529.com/en/services/enfermedades-respiratorias  — cambiada 2026-11-27
+
+## Tanda 104 — cambios del 2026-11-27 (limpieza §9)  📨 ENVIADA 30/11/2026  ✅ PEDIDA 30/11/2026
+
+- [x] https://www.clinica529.com/blog/prediabetes-glucosa-ayunas-a1c-como-frenarla  — cambiada 2026-11-30 (post del blog semanal)
+- [x] https://www.clinica529.com/en/blog/prediabetes-glucosa-ayunas-a1c-como-frenarla  — cambiada 2026-11-30 (post del blog semanal)
+- [x] https://www.clinica529.com/services/ginecologia  — cambiada 2026-11-27
+- [x] https://www.clinica529.com/en/services/ginecologia  — cambiada 2026-11-27
+- [x] https://www.clinica529.com/services/salud-hombre  — cambiada 2026-11-27
+- [x] https://www.clinica529.com/en/services/salud-hombre  — cambiada 2026-11-27
+- [x] https://www.clinica529.com/services/examenes-sangre  — cambiada 2026-11-27
+- [x] https://www.clinica529.com/en/services/examenes-sangre  — cambiada 2026-11-27
+- [x] https://www.clinica529.com/services/infecciones-urinarias  — cambiada 2026-11-27
+- [x] https://www.clinica529.com/en/services/infecciones-urinarias  — cambiada 2026-11-27
