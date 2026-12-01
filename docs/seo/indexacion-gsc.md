@@ -8,12 +8,12 @@ Propiedad: `https://www.clinica529.com/`, cuenta **clinicafamiliar529@gmail.com*
 <!-- tandas:auto -->
 **Estado (actualizado 2026-12-01; URL Inspection API, datos ANTIGUOS del 2026-11-30: antiguos (2026-11-30): --sin-fetch):** 73 de 102 URLs del sitemap indexadas · 29 sin indexar (14 descubierta sin indexar · 7 rastreada sin indexar · 6 desconocida · 2 sin datos).
 
-**Orden** (`playbook/toolkit/indexacion-tandas.py`): primero las 11 páginas cambiadas en git después del último rastreo de Google y no pedidas desde el cambio; después las 8 no indexadas no pedidas en los últimos 14 días.
+**Orden** (`playbook/toolkit/indexacion-tandas.py`): primero las 13 páginas cambiadas en git después del último rastreo de Google y no pedidas desde el cambio; después las 8 no indexadas no pedidas en los últimos 14 días.
 Español antes que inglés y, a igualdad, más impresiones primero. Las indexadas sin cambios no entran; las tandas fijas (`📨 ENVIADA`, "cambios del …") van primero tal cual y las `✅ PEDIDA` pasan al historial.
 7 no indexadas pedidas hace menos de 14 días quedan fuera hasta que se cumpla el plazo (la primera vuelve el 2026-12-12).
 <!-- /tandas:auto -->
 
-## Tanda 105 — cambios del 2026-11-27 (limpieza §9)
+## Tanda 105 — cambios del 2026-11-27 (limpieza §9)  📨 ENVIADA 01/12/2026
 
 - [ ] https://www.clinica529.com/services/electrocardiograma  — cambiada 2026-11-27
 - [ ] https://www.clinica529.com/en/services/electrocardiograma  — cambiada 2026-11-27
@@ -21,13 +21,13 @@ Español antes que inglés y, a igualdad, más impresiones primero. Las indexada
 - [ ] https://www.clinica529.com/en/services/ultrasonido  — cambiada 2026-11-27
 - [ ] https://www.clinica529.com/services/examen-dot  — cambiada 2026-11-27
 - [ ] https://www.clinica529.com/en/services/examen-dot  — cambiada 2026-11-27
-
-## Tanda 106 — cambios del 2026-11-27 (limpieza §9)
-
 - [ ] https://www.clinica529.com/services/unas-encarnadas  — cambiada 2026-11-27
 - [ ] https://www.clinica529.com/en/services/unas-encarnadas  — cambiada 2026-11-27
 - [ ] https://www.clinica529.com/blog/ardor-al-orinar-causas-que-se-revisa-consulta  — cambiada 2026-11-27
 - [ ] https://www.clinica529.com/en/blog/ardor-al-orinar-causas-que-se-revisa-consulta  — cambiada 2026-11-27
+
+## Tanda 106 — cambios del 2026-11-27 (limpieza §9)
+
 - [ ] https://www.clinica529.com/blog/salud-hombre-houston-chequeos-preventivos  — cambiada 2026-11-27
 - [ ] https://www.clinica529.com/en/blog/salud-hombre-houston-chequeos-preventivos  — cambiada 2026-11-27
 
@@ -38,19 +38,21 @@ Español antes que inglés y, a igualdad, más impresiones primero. Las indexada
 
 ## Tanda 110
 
+- [ ] https://www.clinica529.com/blog/absceso-nacido-piel-por-que-no-apretarlo  — cambiada 2026-12-01 · rastreada 2026-11-23 · indexada · pedida 2026-11-09 · 712 impr.
 - [ ] https://www.clinica529.com/services/curacion-heridas  — cambiada 2026-10-06 · rastreada 2026-07-20 · rastreada sin indexar · 40 impr.
 - [ ] https://www.clinica529.com/services/cirugias-menores  — cambiada 2026-10-06 · desconocida · 28 impr.
 - [ ] https://www.clinica529.com/blog  — cambiada 2026-10-06 · rastreada 2026-09-19 · indexada · 21 impr.
 - [ ] https://www.clinica529.com/services/suturas-heridas  — cambiada 2026-10-06 · descubierta sin indexar · 0 impr.
+- [ ] https://www.clinica529.com/en/blog/absceso-nacido-piel-por-que-no-apretarlo  — cambiada 2026-12-01 · rastreada 2026-11-10 · indexada · pedida 2026-11-09 · 646 impr.
 - [ ] https://www.clinica529.com/en/services/vacunas  — cambiada 2026-10-06 · rastreada 2026-09-24 · indexada · 36 impr.
 - [ ] https://www.clinica529.com/en/blog/examen-dot-cdl-camioneros-houston  — cambiada 2026-10-06 · desconocida · 27 impr.
 - [ ] https://www.clinica529.com/en/services/prueba-tuberculosis  — cambiada 2026-10-06 · desconocida · 25 impr.
 - [ ] https://www.clinica529.com/en/blog  — cambiada 2026-10-06 · descubierta sin indexar · 9 impr.
-- [ ] https://www.clinica529.com/en/services/suturas-heridas  — cambiada 2026-10-06 · rastreada 2026-07-20 · rastreada sin indexar · 8 impr.
-- [ ] https://www.clinica529.com/en/services/tiroides  — cambiada 2026-10-06 · descubierta sin indexar · 4 impr.
 
 ## Tanda 111
 
+- [ ] https://www.clinica529.com/en/services/suturas-heridas  — cambiada 2026-10-06 · rastreada 2026-07-20 · rastreada sin indexar · 8 impr.
+- [ ] https://www.clinica529.com/en/services/tiroides  — cambiada 2026-10-06 · descubierta sin indexar · 4 impr.
 - [ ] https://www.clinica529.com/en/blog/laboratorio-clinico-houston-analisis-sangre  — cambiada 2026-10-06 · descubierta sin indexar · 0 impr.
 - [ ] https://www.clinica529.com/services/examen-alcohol-drogas  — cambiada 2026-10-06 · desconocida · pedida 2026-10-13 · 64 impr.
 - [ ] https://www.clinica529.com/services/examen-heces  — cambiada 2026-10-15 · descubierta sin indexar · pedida 2026-10-19 · 21 impr.
@@ -59,6 +61,9 @@ Español antes que inglés y, a igualdad, más impresiones primero. Las indexada
 - [ ] https://www.clinica529.com/en/services/examen-heces  — cambiada 2026-10-15 · rastreada 2026-07-18 · rastreada sin indexar · pedida 2026-10-19 · 34 impr.
 - [ ] https://www.clinica529.com/en/services/enfermedades-transmision-sexual  — cambiada 2026-10-15 · descubierta sin indexar · pedida 2026-10-16 · 7 impr.
 - [ ] https://www.clinica529.com/en/services/anticonceptivos  — cambiada 2026-10-23 · descubierta sin indexar · pedida 2026-10-26 · 0 impr.
+
+## Tanda 112
+
 - [ ] https://www.clinica529.com/en/services/farmacia  — cambiada 2026-10-15 · descubierta sin indexar · pedida 2026-10-16 · 0 impr.
 
 ## Historial (tandas pedidas)
