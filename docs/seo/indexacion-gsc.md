@@ -13,18 +13,18 @@ Español antes que inglés y, a igualdad, más impresiones primero. Las indexada
 7 no indexadas pedidas hace menos de 14 días quedan fuera hasta que se cumpla el plazo (la primera vuelve el 2026-12-12).
 <!-- /tandas:auto -->
 
-## Tanda 105 — cambios del 2026-11-27 (limpieza §9)  📨 ENVIADA 03/12/2026
+## Tanda 105 — cambios del 2026-11-27 (limpieza §9)  📨 ENVIADA 03/12/2026  ✅ PEDIDA 03/12/2026
 
-- [ ] https://www.clinica529.com/services/electrocardiograma  — cambiada 2026-11-27
-- [ ] https://www.clinica529.com/en/services/electrocardiograma  — cambiada 2026-11-27
-- [ ] https://www.clinica529.com/services/ultrasonido  — cambiada 2026-11-27
-- [ ] https://www.clinica529.com/en/services/ultrasonido  — cambiada 2026-11-27
-- [ ] https://www.clinica529.com/services/examen-dot  — cambiada 2026-11-27
-- [ ] https://www.clinica529.com/en/services/examen-dot  — cambiada 2026-11-27
-- [ ] https://www.clinica529.com/services/unas-encarnadas  — cambiada 2026-11-27
-- [ ] https://www.clinica529.com/en/services/unas-encarnadas  — cambiada 2026-11-27
-- [ ] https://www.clinica529.com/blog/ardor-al-orinar-causas-que-se-revisa-consulta  — cambiada 2026-11-27
-- [ ] https://www.clinica529.com/en/blog/ardor-al-orinar-causas-que-se-revisa-consulta  — cambiada 2026-11-27
+- [x] https://www.clinica529.com/services/electrocardiograma  — cambiada 2026-11-27
+- [x] https://www.clinica529.com/en/services/electrocardiograma  — cambiada 2026-11-27
+- [x] https://www.clinica529.com/services/ultrasonido  — cambiada 2026-11-27
+- [x] https://www.clinica529.com/en/services/ultrasonido  — cambiada 2026-11-27
+- [x] https://www.clinica529.com/services/examen-dot  — cambiada 2026-11-27
+- [x] https://www.clinica529.com/en/services/examen-dot  — cambiada 2026-11-27
+- [x] https://www.clinica529.com/services/unas-encarnadas  — cambiada 2026-11-27
+- [x] https://www.clinica529.com/en/services/unas-encarnadas  — cambiada 2026-11-27
+- [x] https://www.clinica529.com/blog/ardor-al-orinar-causas-que-se-revisa-consulta  — cambiada 2026-11-27
+- [x] https://www.clinica529.com/en/blog/ardor-al-orinar-causas-que-se-revisa-consulta  — cambiada 2026-11-27
 
 ## Tanda 106 — cambios del 2026-11-27 (limpieza §9)
 
