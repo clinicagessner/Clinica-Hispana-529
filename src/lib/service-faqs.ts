@@ -117,7 +117,7 @@ export const SERVICE_FAQS: Record<string, ServiceFAQs> = {
       },
       {
         "question": "¿Me hacen pruebas de alergia en la piel?",
-        "answer": "Cuando se necesitan pruebas cutáneas o inmunoterapia, el equipo médico te da la referencia a un especialista en alergias. Mientras tanto puedes empezar el tratamiento de los síntomas en la clínica."
+        "answer": "Las pruebas cutáneas y la inmunoterapia no se hacen en la clínica. Aquí se tratan los síntomas desde la primera consulta y el equipo médico te explica el siguiente paso si las necesitas."
       },
       {
         "question": "¿Cuándo una reacción alérgica es para llamar al 911?",
@@ -139,7 +139,7 @@ export const SERVICE_FAQS: Record<string, ServiceFAQs> = {
       },
       {
         "question": "Do you do allergy skin testing?",
-        "answer": "When skin testing or immunotherapy is needed, the medical team refers you to an allergy specialist. In the meantime you can start treatment for your symptoms at the clinic."
+        "answer": "Skin testing and immunotherapy are not done at the clinic. Your symptoms are treated here from the first visit, and the medical team explains the next step if you need them."
       },
       {
         "question": "When is an allergic reaction a reason to call 911?",
@@ -823,7 +823,7 @@ export const SERVICE_FAQS: Record<string, ServiceFAQs> = {
       },
       {
         "question": "¿Qué no puede detectar un EKG en reposo?",
-        "answer": "No muestra arterias obstruidas que todavía no dan síntomas ni arritmias que aparecen de vez en cuando. Para eso existen la prueba de esfuerzo y el monitor Holter, y se hace la referencia al especialista cuando hace falta."
+        "answer": "No muestra arterias obstruidas que todavía no dan síntomas ni arritmias que aparecen de vez en cuando. Para eso existen la prueba de esfuerzo y el monitor Holter; el equipo médico te dice si los necesitas."
       },
       {
         "question": "¿Si tengo dolor de pecho vengo a la clínica?",
@@ -845,7 +845,7 @@ export const SERVICE_FAQS: Record<string, ServiceFAQs> = {
       },
       {
         "question": "What can a resting EKG not detect?",
-        "answer": "It does not show blocked arteries that are not yet causing symptoms or rhythm problems that only come and go. That is what stress tests and Holter monitors are for, and you are referred to a specialist when needed."
+        "answer": "It does not show blocked arteries that are not yet causing symptoms or rhythm problems that only come and go. That is what stress tests and Holter monitors are for; the medical team tells you whether you need them."
       },
       {
         "question": "If I have chest pain, should I come to the clinic?",
@@ -1203,7 +1203,7 @@ export const SERVICE_FAQS: Record<string, ServiceFAQs> = {
       },
       {
         "question": "¿Hay casos que no se operan en la clínica?",
-        "answer": "Sí: lesiones muy grandes o profundas, las del párpado o cerca de nervios importantes, y los tumores que requieren cirugía mayor se refieren a un cirujano o dermatólogo."
+        "answer": "Sí: lesiones muy grandes o profundas, las del párpado o cerca de nervios importantes, y los tumores que requieren cirugía mayor no se operan en la clínica; el equipo médico te explica el siguiente paso."
       }
     ],
     "faqsEn": [
@@ -1225,7 +1225,7 @@ export const SERVICE_FAQS: Record<string, ServiceFAQs> = {
       },
       {
         "question": "Are there cases the clinic does not operate on?",
-        "answer": "Yes: very large or deep lesions, those on the eyelid or near important nerves, and tumors needing major surgery are referred to a surgeon or dermatologist."
+        "answer": "Yes: very large or deep lesions, those on the eyelid or near important nerves, and tumors needing major surgery are not operated on at the clinic; the medical team explains the next step."
       }
     ]
   },

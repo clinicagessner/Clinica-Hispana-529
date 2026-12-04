@@ -18,7 +18,7 @@ import { Badge } from "@/components/ui/badge";
 import { CONTACT_INFO } from "@/lib/constants";
 
 const features = [
-  { icon: ShieldCheck, text: "Médico Civil Surgeon certificado por USCIS" },
+  { icon: ShieldCheck, text: "Civil Surgeon autorizado por USCIS" },
   { icon: CalendarCheck, text: "Resultados en 3-5 días hábiles" },
   { icon: CheckCircle, text: "Atención 100% en español" },
   { icon: Phone, text: "Sin cita previa necesaria" },
