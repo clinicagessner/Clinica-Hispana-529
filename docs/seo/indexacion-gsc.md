@@ -26,21 +26,28 @@ Español antes que inglés y, a igualdad, más impresiones primero. Las indexada
 - [x] https://www.clinica529.com/blog/ardor-al-orinar-causas-que-se-revisa-consulta  — cambiada 2026-11-27
 - [x] https://www.clinica529.com/en/blog/ardor-al-orinar-causas-que-se-revisa-consulta  — cambiada 2026-11-27
 
-## Tanda 106 — cambios del 2026-11-27 (limpieza §9)
-
-- [ ] https://www.clinica529.com/blog/salud-hombre-houston-chequeos-preventivos  — cambiada 2026-11-27
-- [ ] https://www.clinica529.com/en/blog/salud-hombre-houston-chequeos-preventivos  — cambiada 2026-11-27
-
 ## Tanda 109 — cambios del 2026-11-30 (devueltas de la tanda de hoy por el post del blog semanal)
 
 - [ ] https://www.clinica529.com/services/prueba-strep  — cambiada 2026-11-30
 - [ ] https://www.clinica529.com/en/services/prueba-strep  — cambiada 2026-11-30
 
+## Tanda 113 — cambios del 2026-12-04 (análisis diario: referencias al especialista con la fórmula única)  📨 ENVIADA 04/12/2026
+
+- [ ] https://www.clinica529.com/services/tiroides  — cambiada 2026-12-04
+- [ ] https://www.clinica529.com/en/services/tiroides  — cambiada 2026-12-04
+- [ ] https://www.clinica529.com/services/alergias  — cambiada 2026-12-04
+- [ ] https://www.clinica529.com/en/services/alergias  — cambiada 2026-12-04
+- [ ] https://www.clinica529.com/services/cirugias-menores  — cambiada 2026-12-04
+- [ ] https://www.clinica529.com/en/services/cirugias-menores  — cambiada 2026-12-04
+- [ ] https://www.clinica529.com/services/electrocardiograma  — cambiada 2026-12-04
+- [ ] https://www.clinica529.com/en/services/electrocardiograma  — cambiada 2026-12-04
+- [ ] https://www.clinica529.com/blog/salud-hombre-houston-chequeos-preventivos  — cambiada 2026-11-27
+- [ ] https://www.clinica529.com/en/blog/salud-hombre-houston-chequeos-preventivos  — cambiada 2026-11-27
+
 ## Tanda 110
 
 - [ ] https://www.clinica529.com/blog/absceso-nacido-piel-por-que-no-apretarlo  — cambiada 2026-12-01 · rastreada 2026-11-23 · indexada · pedida 2026-11-09 · 712 impr.
 - [ ] https://www.clinica529.com/services/curacion-heridas  — cambiada 2026-10-06 · rastreada 2026-07-20 · rastreada sin indexar · 40 impr.
-- [ ] https://www.clinica529.com/services/cirugias-menores  — cambiada 2026-10-06 · desconocida · 28 impr.
 - [ ] https://www.clinica529.com/blog  — cambiada 2026-10-06 · rastreada 2026-09-19 · indexada · 21 impr.
 - [ ] https://www.clinica529.com/services/suturas-heridas  — cambiada 2026-10-06 · descubierta sin indexar · 0 impr.
 - [ ] https://www.clinica529.com/en/blog/absceso-nacido-piel-por-que-no-apretarlo  — cambiada 2026-12-01 · rastreada 2026-11-10 · indexada · pedida 2026-11-09 · 646 impr.
@@ -52,7 +59,6 @@ Español antes que inglés y, a igualdad, más impresiones primero. Las indexada
 ## Tanda 111
 
 - [ ] https://www.clinica529.com/en/services/suturas-heridas  — cambiada 2026-10-06 · rastreada 2026-07-20 · rastreada sin indexar · 8 impr.
-- [ ] https://www.clinica529.com/en/services/tiroides  — cambiada 2026-10-06 · descubierta sin indexar · 4 impr.
 - [ ] https://www.clinica529.com/en/blog/laboratorio-clinico-houston-analisis-sangre  — cambiada 2026-10-06 · descubierta sin indexar · 0 impr.
 - [ ] https://www.clinica529.com/services/examen-alcohol-drogas  — cambiada 2026-10-06 · desconocida · pedida 2026-10-13 · 64 impr.
 - [ ] https://www.clinica529.com/services/examen-heces  — cambiada 2026-10-15 · descubierta sin indexar · pedida 2026-10-19 · 21 impr.
