@@ -18,18 +18,22 @@ Español antes que inglés y, a igualdad, más impresiones primero. Las indexada
 - [ ] https://www.clinica529.com/services/prueba-strep  — cambiada 2026-11-30
 - [ ] https://www.clinica529.com/en/services/prueba-strep  — cambiada 2026-11-30
 
-## Tanda 113 — cambios del 2026-12-04 (análisis diario: referencias al especialista con la fórmula única)  📨 ENVIADA 04/12/2026
+## Tanda 116 — cambios del 2026-12-05 (devueltas por error de GSC el 04/12)
 
-- [ ] https://www.clinica529.com/services/tiroides  — cambiada 2026-12-04
-- [ ] https://www.clinica529.com/en/services/tiroides  — cambiada 2026-12-04
-- [ ] https://www.clinica529.com/services/alergias  — cambiada 2026-12-04
-- [ ] https://www.clinica529.com/en/services/alergias  — cambiada 2026-12-04
-- [ ] https://www.clinica529.com/services/cirugias-menores  — cambiada 2026-12-04
-- [ ] https://www.clinica529.com/en/services/cirugias-menores  — cambiada 2026-12-04
-- [ ] https://www.clinica529.com/services/electrocardiograma  — cambiada 2026-12-04
-- [ ] https://www.clinica529.com/en/services/electrocardiograma  — cambiada 2026-12-04
-- [ ] https://www.clinica529.com/blog/salud-hombre-houston-chequeos-preventivos  — cambiada 2026-11-27
-- [ ] https://www.clinica529.com/en/blog/salud-hombre-houston-chequeos-preventivos  — cambiada 2026-11-27
+- [ ] https://www.clinica529.com/en/services/electrocardiograma  — cambiada 2026-12-05
+
+## Tanda 113 — cambios del 2026-12-04 (análisis diario: referencias al especialista con la fórmula única)  📨 ENVIADA 04/12/2026  ✅ PEDIDA 04/12/2026
+
+- [x] https://www.clinica529.com/services/tiroides  — cambiada 2026-12-04
+- [x] https://www.clinica529.com/en/services/tiroides  — cambiada 2026-12-04
+- [x] https://www.clinica529.com/services/alergias  — cambiada 2026-12-04
+- [x] https://www.clinica529.com/en/services/alergias  — cambiada 2026-12-04
+- [x] https://www.clinica529.com/services/cirugias-menores  — cambiada 2026-12-04
+- [x] https://www.clinica529.com/en/services/cirugias-menores  — cambiada 2026-12-04
+- [x] https://www.clinica529.com/services/electrocardiograma  — cambiada 2026-12-04
+- [x] https://www.clinica529.com/en/services/electrocardiograma  — cambiada 2026-12-04
+- [x] https://www.clinica529.com/blog/salud-hombre-houston-chequeos-preventivos  — cambiada 2026-11-27
+- [x] https://www.clinica529.com/en/blog/salud-hombre-houston-chequeos-preventivos  — cambiada 2026-11-27
 
 ## Tanda 114
 
