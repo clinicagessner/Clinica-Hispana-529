@@ -6,53 +6,37 @@ poner `✅ PEDIDA dd/mm/aaaa` en su encabezado. Límite: 10 peticiones al día p
 Propiedad: `https://www.clinica529.com/`, cuenta **clinicafamiliar529@gmail.com**.
 
 <!-- tandas:auto -->
-**Estado (actualizado 2026-12-04; URL Inspection API, datos de hoy 2026-12-04):** 75 de 102 URLs del sitemap indexadas · 27 sin indexar (19 descubierta sin indexar · 5 desconocida · 3 rastreada sin indexar).
+**Estado (actualizado 2026-12-05; URL Inspection API, datos ANTIGUOS del 2026-12-04: antiguos (2026-12-04): --sin-fetch):** 75 de 102 URLs del sitemap indexadas · 27 sin indexar (19 descubierta sin indexar · 5 desconocida · 3 rastreada sin indexar).
 
-**Orden** (`playbook/toolkit/indexacion-tandas.py`): primero las 12 páginas cambiadas en git después del último rastreo de Google y no pedidas desde el cambio; después las 8 no indexadas no pedidas en los últimos 14 días.
+**Orden** (`playbook/toolkit/indexacion-tandas.py`): primero las 9 páginas cambiadas en git después del último rastreo de Google y no pedidas desde el cambio; después las 8 no indexadas no pedidas en los últimos 14 días.
 Español antes que inglés y, a igualdad, más impresiones primero. Las indexadas sin cambios no entran; las tandas fijas (`📨 ENVIADA`, "cambios del …") van primero tal cual y las `✅ PEDIDA` pasan al historial.
-8 no indexadas pedidas hace menos de 14 días quedan fuera hasta que se cumpla el plazo (la primera vuelve el 2026-12-12).
+11 no indexadas pedidas hace menos de 14 días quedan fuera hasta que se cumpla el plazo (la primera vuelve el 2026-12-12).
 <!-- /tandas:auto -->
 
-## Tanda 109 — cambios del 2026-11-30 (devueltas de la tanda de hoy por el post del blog semanal)
+## Tanda 109 — cambios del 2026-11-30 (devueltas de la tanda de hoy por el post del blog semanal)  📨 ENVIADA 05/12/2026
 
 - [ ] https://www.clinica529.com/services/prueba-strep  — cambiada 2026-11-30
 - [ ] https://www.clinica529.com/en/services/prueba-strep  — cambiada 2026-11-30
-
-## Tanda 116 — cambios del 2026-12-05 (devueltas por error de GSC el 04/12)
-
 - [ ] https://www.clinica529.com/en/services/electrocardiograma  — cambiada 2026-12-05
-
-## Tanda 113 — cambios del 2026-12-04 (análisis diario: referencias al especialista con la fórmula única)  📨 ENVIADA 04/12/2026  ✅ PEDIDA 04/12/2026
-
-- [x] https://www.clinica529.com/services/tiroides  — cambiada 2026-12-04
-- [x] https://www.clinica529.com/en/services/tiroides  — cambiada 2026-12-04
-- [x] https://www.clinica529.com/services/alergias  — cambiada 2026-12-04
-- [x] https://www.clinica529.com/en/services/alergias  — cambiada 2026-12-04
-- [x] https://www.clinica529.com/services/cirugias-menores  — cambiada 2026-12-04
-- [x] https://www.clinica529.com/en/services/cirugias-menores  — cambiada 2026-12-04
-- [x] https://www.clinica529.com/services/electrocardiograma  — cambiada 2026-12-04
-- [x] https://www.clinica529.com/en/services/electrocardiograma  — cambiada 2026-12-04
-- [x] https://www.clinica529.com/blog/salud-hombre-houston-chequeos-preventivos  — cambiada 2026-11-27
-- [x] https://www.clinica529.com/en/blog/salud-hombre-houston-chequeos-preventivos  — cambiada 2026-11-27
+- [ ] https://www.clinica529.com  — cambiada 2026-12-04 · rastreada 2026-11-30 · indexada · pedida 2026-11-28 · 4424 impr.
+- [ ] https://www.clinica529.com/blog/absceso-nacido-piel-por-que-no-apretarlo  — cambiada 2026-12-01 · rastreada 2026-11-23 · indexada · pedida 2026-11-09 · 895 impr.
+- [ ] https://www.clinica529.com/en  — cambiada 2026-12-04 · rastreada 2026-12-02 · indexada · pedida 2026-11-28 · 1419 impr.
 
 ## Tanda 114
 
-- [ ] https://www.clinica529.com  — cambiada 2026-12-04 · rastreada 2026-11-30 · indexada · pedida 2026-11-28 · 4424 impr.
-- [ ] https://www.clinica529.com/blog/absceso-nacido-piel-por-que-no-apretarlo  — cambiada 2026-12-01 · rastreada 2026-11-23 · indexada · pedida 2026-11-09 · 895 impr.
 - [ ] https://www.clinica529.com/services/curacion-heridas  — cambiada 2026-10-06 · rastreada 2026-07-20 · rastreada sin indexar · 25 impr.
 - [ ] https://www.clinica529.com/blog  — cambiada 2026-10-06 · rastreada 2026-09-19 · indexada · 5 impr.
 - [ ] https://www.clinica529.com/services/suturas-heridas  — cambiada 2026-10-06 · descubierta sin indexar · 0 impr.
-- [ ] https://www.clinica529.com/en  — cambiada 2026-12-04 · rastreada 2026-12-02 · indexada · pedida 2026-11-28 · 1419 impr.
 - [ ] https://www.clinica529.com/en/services/vacunas  — cambiada 2026-10-06 · rastreada 2026-09-24 · indexada · 20 impr.
 - [ ] https://www.clinica529.com/en/blog  — cambiada 2026-10-06 · descubierta sin indexar · 6 impr.
 - [ ] https://www.clinica529.com/en/blog/examen-dot-cdl-camioneros-houston  — cambiada 2026-10-06 · desconocida · 5 impr.
 - [ ] https://www.clinica529.com/en/services/prueba-tuberculosis  — cambiada 2026-10-06 · desconocida · 5 impr.
-
-## Tanda 115
-
 - [ ] https://www.clinica529.com/en/services/suturas-heridas  — cambiada 2026-10-06 · rastreada 2026-07-20 · rastreada sin indexar · 3 impr.
 - [ ] https://www.clinica529.com/en/blog/laboratorio-clinico-houston-analisis-sangre  — cambiada 2026-10-06 · descubierta sin indexar · 0 impr.
 - [ ] https://www.clinica529.com/services/examen-alcohol-drogas  — cambiada 2026-10-06 · descubierta sin indexar · pedida 2026-10-13 · 27 impr.
+
+## Tanda 115
+
 - [ ] https://www.clinica529.com/services/examen-heces  — cambiada 2026-10-15 · desconocida · pedida 2026-10-19 · 5 impr.
 - [ ] https://www.clinica529.com/services  — cambiada 2026-11-03 · descubierta sin indexar · pedida 2026-11-06 · 0 impr.
 - [ ] https://www.clinica529.com/en/services/examen-heces  — cambiada 2026-10-15 · descubierta sin indexar · pedida 2026-10-19 · 17 impr.
@@ -300,3 +284,16 @@ Español antes que inglés y, a igualdad, más impresiones primero. Las indexada
 - [x] https://www.clinica529.com/en/services/unas-encarnadas  — cambiada 2026-11-27
 - [x] https://www.clinica529.com/blog/ardor-al-orinar-causas-que-se-revisa-consulta  — cambiada 2026-11-27
 - [x] https://www.clinica529.com/en/blog/ardor-al-orinar-causas-que-se-revisa-consulta  — cambiada 2026-11-27
+
+## Tanda 113 — cambios del 2026-12-04 (análisis diario: referencias al especialista con la fórmula única)  📨 ENVIADA 04/12/2026  ✅ PEDIDA 04/12/2026
+
+- [x] https://www.clinica529.com/services/tiroides  — cambiada 2026-12-04
+- [x] https://www.clinica529.com/en/services/tiroides  — cambiada 2026-12-04
+- [x] https://www.clinica529.com/services/alergias  — cambiada 2026-12-04
+- [x] https://www.clinica529.com/en/services/alergias  — cambiada 2026-12-04
+- [x] https://www.clinica529.com/services/cirugias-menores  — cambiada 2026-12-04
+- [x] https://www.clinica529.com/en/services/cirugias-menores  — cambiada 2026-12-04
+- [x] https://www.clinica529.com/services/electrocardiograma  — cambiada 2026-12-04
+- [x] https://www.clinica529.com/en/services/electrocardiograma  — cambiada 2026-12-04
+- [x] https://www.clinica529.com/blog/salud-hombre-houston-chequeos-preventivos  — cambiada 2026-11-27
+- [x] https://www.clinica529.com/en/blog/salud-hombre-houston-chequeos-preventivos  — cambiada 2026-11-27
