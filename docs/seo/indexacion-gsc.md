@@ -6,14 +6,14 @@ poner `✅ PEDIDA dd/mm/aaaa` en su encabezado. Límite: 10 peticiones al día p
 Propiedad: `https://www.clinica529.com/`, cuenta **clinicafamiliar529@gmail.com**.
 
 <!-- tandas:auto -->
-**Estado (actualizado 2026-12-05; URL Inspection API, datos ANTIGUOS del 2026-12-04: antiguos (2026-12-04): --sin-fetch):** 75 de 102 URLs del sitemap indexadas · 27 sin indexar (19 descubierta sin indexar · 5 desconocida · 3 rastreada sin indexar).
+**Estado (actualizado 2026-12-06; URL Inspection API, datos ANTIGUOS del 2026-12-04: antiguos (2026-12-04): --sin-fetch):** 75 de 102 URLs del sitemap indexadas · 27 sin indexar (19 descubierta sin indexar · 5 desconocida · 3 rastreada sin indexar).
 
 **Orden** (`playbook/toolkit/indexacion-tandas.py`): primero las 9 páginas cambiadas en git después del último rastreo de Google y no pedidas desde el cambio; después las 8 no indexadas no pedidas en los últimos 14 días.
 Español antes que inglés y, a igualdad, más impresiones primero. Las indexadas sin cambios no entran; las tandas fijas (`📨 ENVIADA`, "cambios del …") van primero tal cual y las `✅ PEDIDA` pasan al historial.
 11 no indexadas pedidas hace menos de 14 días quedan fuera hasta que se cumpla el plazo (la primera vuelve el 2026-12-12).
 <!-- /tandas:auto -->
 
-## Tanda 109 — cambios del 2026-11-30 (devueltas de la tanda de hoy por el post del blog semanal)  📨 ENVIADA 05/12/2026
+## Tanda 109 — cambios del 2026-11-30 (devueltas de la tanda de hoy por el post del blog semanal)  📨 ENVIADA 06/12/2026
 
 - [ ] https://www.clinica529.com/services/prueba-strep  — cambiada 2026-11-30
 - [ ] https://www.clinica529.com/en/services/prueba-strep  — cambiada 2026-11-30
