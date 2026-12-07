@@ -13,6 +13,11 @@ Español antes que inglés y, a igualdad, más impresiones primero. Las indexada
 11 no indexadas pedidas hace menos de 14 días quedan fuera hasta que se cumpla el plazo (la primera vuelve el 2026-12-12).
 <!-- /tandas:auto -->
 
+## Tanda 116 — cambios del 2026-12-07 (post del blog semanal)  📨 ENVIADA 07/12/2026
+
+- [ ] https://www.clinica529.com/blog/alergia-cedro-montana-invierno-houston  — cambiada 2026-12-07
+- [ ] https://www.clinica529.com/en/blog/alergia-cedro-montana-invierno-houston  — cambiada 2026-12-07
+
 ## Tanda 114
 
 - [ ] https://www.clinica529.com/services/curacion-heridas  — cambiada 2026-10-06 · rastreada 2026-07-20 · rastreada sin indexar · 39 impr.
