@@ -13,14 +13,14 @@ Español antes que inglés y, a igualdad, más impresiones primero. Las indexada
 11 no indexadas pedidas hace menos de 14 días quedan fuera hasta que se cumpla el plazo (la primera vuelve el 2026-12-12).
 <!-- /tandas:auto -->
 
-## Tanda 109 — cambios del 2026-11-30 (devueltas de la tanda de hoy por el post del blog semanal)  📨 ENVIADA 06/12/2026
+## Tanda 109 — cambios del 2026-11-30 (devueltas de la tanda de hoy por el post del blog semanal)  📨 ENVIADA 06/12/2026  ✅ PEDIDA 06/12/2026
 
-- [ ] https://www.clinica529.com/services/prueba-strep  — cambiada 2026-11-30
-- [ ] https://www.clinica529.com/en/services/prueba-strep  — cambiada 2026-11-30
-- [ ] https://www.clinica529.com/en/services/electrocardiograma  — cambiada 2026-12-05
-- [ ] https://www.clinica529.com  — cambiada 2026-12-04 · rastreada 2026-11-30 · indexada · pedida 2026-11-28 · 4424 impr.
-- [ ] https://www.clinica529.com/blog/absceso-nacido-piel-por-que-no-apretarlo  — cambiada 2026-12-01 · rastreada 2026-11-23 · indexada · pedida 2026-11-09 · 895 impr.
-- [ ] https://www.clinica529.com/en  — cambiada 2026-12-04 · rastreada 2026-12-02 · indexada · pedida 2026-11-28 · 1419 impr.
+- [x] https://www.clinica529.com/services/prueba-strep  — cambiada 2026-11-30
+- [x] https://www.clinica529.com/en/services/prueba-strep  — cambiada 2026-11-30
+- [x] https://www.clinica529.com/en/services/electrocardiograma  — cambiada 2026-12-05
+- [x] https://www.clinica529.com  — cambiada 2026-12-04 · rastreada 2026-11-30 · indexada · pedida 2026-11-28 · 4424 impr.
+- [x] https://www.clinica529.com/blog/absceso-nacido-piel-por-que-no-apretarlo  — cambiada 2026-12-01 · rastreada 2026-11-23 · indexada · pedida 2026-11-09 · 895 impr.
+- [x] https://www.clinica529.com/en  — cambiada 2026-12-04 · rastreada 2026-12-02 · indexada · pedida 2026-11-28 · 1419 impr.
 
 ## Tanda 114
 
