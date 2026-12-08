@@ -6,19 +6,19 @@ poner `✅ PEDIDA dd/mm/aaaa` en su encabezado. Límite: 10 peticiones al día p
 Propiedad: `https://www.clinica529.com/`, cuenta **clinicafamiliar529@gmail.com**.
 
 <!-- tandas:auto -->
-**Estado (actualizado 2026-12-07; URL Inspection API, datos de hoy 2026-12-07):** 76 de 102 URLs del sitemap indexadas · 26 sin indexar (15 desconocida · 9 descubierta sin indexar · 2 rastreada sin indexar).
+**Estado (actualizado 2026-12-08; URL Inspection API, datos ANTIGUOS del 2026-12-07: antiguos (2026-12-07): --sin-fetch):** 76 de 104 URLs del sitemap indexadas · 28 sin indexar (15 desconocida · 9 descubierta sin indexar · 2 rastreada sin indexar · 2 sin datos).
 
 **Orden** (`playbook/toolkit/indexacion-tandas.py`): primero las 9 páginas cambiadas en git después del último rastreo de Google y no pedidas desde el cambio; después las 8 no indexadas no pedidas en los últimos 14 días.
 Español antes que inglés y, a igualdad, más impresiones primero. Las indexadas sin cambios no entran; las tandas fijas (`📨 ENVIADA`, "cambios del …") van primero tal cual y las `✅ PEDIDA` pasan al historial.
 11 no indexadas pedidas hace menos de 14 días quedan fuera hasta que se cumpla el plazo (la primera vuelve el 2026-12-12).
 <!-- /tandas:auto -->
 
-## Tanda 116 — cambios del 2026-12-07 (post del blog semanal)  📨 ENVIADA 07/12/2026
+## Tanda 116 — cambios del 2026-12-07 (post del blog semanal)  📨 ENVIADA 08/12/2026
 
 - [ ] https://www.clinica529.com/blog/alergia-cedro-montana-invierno-houston  — cambiada 2026-12-07
 - [ ] https://www.clinica529.com/en/blog/alergia-cedro-montana-invierno-houston  — cambiada 2026-12-07
 
-## Tanda 114
+## Tanda 117
 
 - [ ] https://www.clinica529.com/services/curacion-heridas  — cambiada 2026-10-06 · rastreada 2026-07-20 · rastreada sin indexar · 39 impr.
 - [ ] https://www.clinica529.com/blog  — cambiada 2026-10-06 · rastreada 2026-09-19 · indexada · 18 impr.
@@ -31,7 +31,7 @@ Español antes que inglés y, a igualdad, más impresiones primero. Las indexada
 - [ ] https://www.clinica529.com/en/blog/laboratorio-clinico-houston-analisis-sangre  — cambiada 2026-10-06 · desconocida · 0 impr.
 - [ ] https://www.clinica529.com/services/examen-alcohol-drogas  — cambiada 2026-10-06 · descubierta sin indexar · pedida 2026-10-13 · 62 impr.
 
-## Tanda 115
+## Tanda 118
 
 - [ ] https://www.clinica529.com/services/examen-heces  — cambiada 2026-10-15 · descubierta sin indexar · pedida 2026-10-19 · 13 impr.
 - [ ] https://www.clinica529.com/services  — cambiada 2026-11-03 · desconocida · pedida 2026-11-06 · 0 impr.
