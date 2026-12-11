@@ -13,17 +13,18 @@ Español antes que inglés y, a igualdad, más impresiones primero. Las indexada
 13 no indexadas pedidas hace menos de 14 días quedan fuera hasta que se cumpla el plazo (la primera vuelve el 2026-12-12).
 <!-- /tandas:auto -->
 
-## Tanda 119 — cambios del 2026-12-11 (promo chequeos en familia)
+## Tanda 119 — cambios del 2026-12-11 (promo chequeos en familia)  📨 ENVIADA 11/12/2026
 
 - [ ] https://www.clinica529.com/  — cambiada 2026-12-11
 - [ ] https://www.clinica529.com/en  — cambiada 2026-12-11
 - [ ] https://www.clinica529.com/promociones  — cambiada 2026-12-11
 - [ ] https://www.clinica529.com/en/promociones  — cambiada 2026-12-11
+- [ ] https://www.clinica529.com/services/farmacia  — cambiada 2026-12-10 · rastreada 2026-07-20 · indexada · pedida 2026-10-16 · 19 impr.
+- [ ] https://www.clinica529.com/en/services/farmacia  — cambiada 2026-12-10 · descubierta sin indexar · pedida 2026-10-16 · 0 impr.
 
 ## Tanda 120
 
 - [ ] https://www.clinica529.com/blog  — cambiada 2026-10-06 · rastreada 2026-09-19 · indexada · 52 impr.
-- [ ] https://www.clinica529.com/services/farmacia  — cambiada 2026-12-10 · rastreada 2026-07-20 · indexada · pedida 2026-10-16 · 19 impr.
 - [ ] https://www.clinica529.com/services/curacion-heridas  — cambiada 2026-10-06 · rastreada 2026-07-20 · indexada · 14 impr.
 - [ ] https://www.clinica529.com/services/prueba-tuberculosis  — cambiada 2026-10-06 · rastreada 2026-09-27 · indexada · 0 impr.
 - [ ] https://www.clinica529.com/services/suturas-heridas  — cambiada 2026-10-06 · descubierta sin indexar · 0 impr.
@@ -40,7 +41,6 @@ Español antes que inglés y, a igualdad, más impresiones primero. Las indexada
 - [ ] https://www.clinica529.com/en/blog/absceso-nacido-piel-por-que-no-apretarlo  — cambiada 2026-11-30 · sin datos de inspección · pedida 2026-11-09 · 0 impr.
 - [ ] https://www.clinica529.com/en/blog/laboratorio-clinico-houston-analisis-sangre  — cambiada 2026-10-06 · descubierta sin indexar · 0 impr.
 - [ ] https://www.clinica529.com/en/services/examen-alcohol-drogas  — cambiada 2026-10-06 · descubierta sin indexar · 0 impr.
-- [ ] https://www.clinica529.com/en/services/farmacia  — cambiada 2026-12-10 · descubierta sin indexar · pedida 2026-10-16 · 0 impr.
 - [ ] https://www.clinica529.com/en/services/vacunas  — cambiada 2026-10-06 · rastreada 2026-09-24 · indexada · 0 impr.
 - [ ] https://www.clinica529.com/blog/salud-mujer-houston-servicios-ginecologia  — cambiada 2026-10-23 · rastreada 2026-07-20 · rastreada sin indexar · pedida 2026-10-25 · 50 impr.
 - [ ] https://www.clinica529.com/services/anticonceptivos  — cambiada 2026-10-23 · ? · pedida 2026-10-25 · 45 impr.
