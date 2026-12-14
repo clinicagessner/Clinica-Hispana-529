@@ -13,10 +13,10 @@ Español antes que inglés y, a igualdad, más impresiones primero. Las indexada
 7 no indexadas pedidas hace menos de 14 días quedan fuera hasta que se cumpla el plazo (la primera vuelve el 2026-12-17).
 <!-- /tandas:auto -->
 
-## Tanda 122 — cambios del 2026-12-14 (post del blog semanal)  📨 ENVIADA 14/12/2026
+## Tanda 122 — cambios del 2026-12-14 (post del blog semanal)  📨 ENVIADA 14/12/2026  ✅ PEDIDA 14/12/2026
 
-- [ ] https://www.clinica529.com/blog/vitamina-d-baja-invierno-senales-analisis-sangre  — cambiada 2026-12-14
-- [ ] https://www.clinica529.com/en/blog/vitamina-d-baja-invierno-senales-analisis-sangre  — cambiada 2026-12-14
+- [x] https://www.clinica529.com/blog/vitamina-d-baja-invierno-senales-analisis-sangre  — cambiada 2026-12-14
+- [x] https://www.clinica529.com/en/blog/vitamina-d-baja-invierno-senales-analisis-sangre  — cambiada 2026-12-14
 
 ## Tanda 120
 
