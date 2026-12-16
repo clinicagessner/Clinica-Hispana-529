@@ -34,6 +34,15 @@ const nextConfig: NextConfig = {
     // la web anterior de clinica529.com. Los ~150 redirects de WordPress del
     // proyecto de referencia (Airline) se eliminaron: no aplican a esta clínica.
     return [
+      // La copia de producción en vercel.app respondía 200 y Google la usaba para
+      // descubrir URLs (2026-12-16): 308 al dominio. Solo este host exacto (las
+      // vistas previas de Vercel siguen funcionando).
+      {
+        source: "/:path*",
+        has: [{ type: "host", value: "clinica-hispana-529.vercel.app" }],
+        destination: "https://www.clinica529.com/:path*",
+        permanent: true,
+      },
       { source: "/servicios", destination: "/services", permanent: true },
       { source: "/servicios/:path*", destination: "/services", permanent: true },
       { source: "/nosotros", destination: "/", permanent: true },
