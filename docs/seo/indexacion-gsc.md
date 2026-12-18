@@ -6,11 +6,11 @@ poner `✅ PEDIDA dd/mm/aaaa` en su encabezado. Límite: 10 peticiones al día p
 Propiedad: `https://www.clinica529.com/`, cuenta **clinicafamiliar529@gmail.com**.
 
 <!-- tandas:auto -->
-**Estado (actualizado 2026-12-17; URL Inspection API, datos ANTIGUOS del 2026-12-14: antiguos (2026-12-14): --sin-fetch):** 78 de 106 URLs del sitemap indexadas · 28 sin indexar (16 descubierta sin indexar · 6 desconocida · 4 rastreada sin indexar · 2 sin datos).
+**Estado (actualizado 2026-12-18; URL Inspection API, datos ANTIGUOS del 2026-12-14: antiguos (2026-12-14): --sin-fetch):** 78 de 106 URLs del sitemap indexadas · 28 sin indexar (16 descubierta sin indexar · 6 desconocida · 4 rastreada sin indexar · 2 sin datos).
 
-**Orden** (`playbook/toolkit/indexacion-tandas.py`): primero las 9 páginas cambiadas en git después del último rastreo de Google y no pedidas desde el cambio; después las 14 no indexadas no pedidas en los últimos 14 días.
+**Orden** (`playbook/toolkit/indexacion-tandas.py`): primero las 9 páginas cambiadas en git después del último rastreo de Google y no pedidas desde el cambio; después las 16 no indexadas no pedidas en los últimos 14 días.
 Español antes que inglés y, a igualdad, más impresiones primero. Las indexadas sin cambios no entran; las tandas fijas (`📨 ENVIADA`, "cambios del …") van primero tal cual y las `✅ PEDIDA` pasan al historial.
-6 no indexadas pedidas hace menos de 14 días quedan fuera hasta que se cumpla el plazo (la primera vuelve el 2026-12-18).
+4 no indexadas pedidas hace menos de 14 días quedan fuera hasta que se cumpla el plazo (la primera vuelve el 2026-12-20).
 <!-- /tandas:auto -->
 
 ## Tanda 123
@@ -29,6 +29,7 @@ Español antes que inglés y, a igualdad, más impresiones primero. Las indexada
 ## Tanda 124
 
 - [ ] https://www.clinica529.com/services/ultrasonido  — cambiada 2026-11-28 · descubierta sin indexar · pedida 2026-12-03 · 47 impr.
+- [ ] https://www.clinica529.com/services/cirugias-menores  — cambiada 2026-12-04 · descubierta sin indexar · pedida 2026-12-04 · 24 impr.
 - [ ] https://www.clinica529.com/services/examen-heces  — cambiada 2026-10-15 · descubierta sin indexar · pedida 2026-10-19 · 13 impr.
 - [ ] https://www.clinica529.com/services/examenes-inmigracion  — cambiada 2026-11-27 · descubierta sin indexar · pedida 2026-11-28 · 10 impr.
 - [ ] https://www.clinica529.com/en/services/sueros-vitaminados  — cambiada 2026-11-03 · descubierta sin indexar · pedida 2026-11-04 · 45 impr.
@@ -37,10 +38,11 @@ Español antes que inglés y, a igualdad, más impresiones primero. Las indexada
 - [ ] https://www.clinica529.com/en/services/examenes-sangre  — cambiada 2026-11-28 · descubierta sin indexar · pedida 2026-11-30 · 7 impr.
 - [ ] https://www.clinica529.com/en/services/ultrasonido  — cambiada 2026-11-28 · descubierta sin indexar · pedida 2026-12-03 · 6 impr.
 - [ ] https://www.clinica529.com/en/services/enfermedades-transmision-sexual  — cambiada 2026-10-15 · desconocida · pedida 2026-10-16 · 5 impr.
-- [ ] https://www.clinica529.com/en/services/prueba-embarazo  — cambiada 2026-10-23 · rastreada 2026-09-17 · rastreada sin indexar · pedida 2026-10-25 · 4 impr.
 
 ## Tanda 125
 
+- [ ] https://www.clinica529.com/en/services/prueba-embarazo  — cambiada 2026-10-23 · rastreada 2026-09-17 · rastreada sin indexar · pedida 2026-10-25 · 4 impr.
+- [ ] https://www.clinica529.com/en/services/tiroides  — cambiada 2026-12-04 · descubierta sin indexar · pedida 2026-12-04 · 4 impr.
 - [ ] https://www.clinica529.com/en/services/anticonceptivos  — cambiada 2026-10-23 · descubierta sin indexar · pedida 2026-10-26 · 0 impr.
 - [ ] https://www.clinica529.com/en/services/infecciones-urinarias  — cambiada 2026-11-28 · descubierta sin indexar · pedida 2026-11-30 · 0 impr.
 - [ ] https://www.clinica529.com/en/services/salud-hombre  — cambiada 2026-11-28 · descubierta sin indexar · pedida 2026-11-30 · 0 impr.
