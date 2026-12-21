@@ -6,7 +6,7 @@ poner `✅ PEDIDA dd/mm/aaaa` en su encabezado. Límite: 10 peticiones al día p
 Propiedad: `https://www.clinica529.com/`, cuenta **clinicafamiliar529@gmail.com**.
 
 <!-- tandas:auto -->
-**Estado (actualizado 2026-12-20; URL Inspection API, datos de hoy 2026-12-20):** 80 de 106 URLs del sitemap indexadas · 26 sin indexar (14 descubierta sin indexar · 8 desconocida · 4 rastreada sin indexar).
+**Estado (actualizado 2026-12-21; URL Inspection API, datos de hoy 2026-12-21):** 81 de 106 URLs del sitemap indexadas · 25 sin indexar (13 descubierta sin indexar · 9 desconocida · 3 rastreada sin indexar).
 
 **Orden** (`playbook/toolkit/indexacion-tandas.py`): primero las 9 páginas cambiadas en git después del último rastreo de Google y no pedidas desde el cambio; después las 17 no indexadas no pedidas en los últimos 14 días.
 Español antes que inglés y, a igualdad, más impresiones primero. Las indexadas sin cambios no entran; las tandas fijas (`📨 ENVIADA`, "cambios del …") van primero tal cual y las `✅ PEDIDA` pasan al historial.
@@ -15,38 +15,38 @@ Español antes que inglés y, a igualdad, más impresiones primero. Las indexada
 
 ## Tanda 123
 
-- [ ] https://www.clinica529.com/services/curacion-heridas  — cambiada 2026-10-06 · rastreada 2026-07-20 · rastreada sin indexar · 13 impr.
-- [ ] https://www.clinica529.com/blog  — cambiada 2026-10-06 · rastreada 2026-09-19 · indexada · 0 impr.
-- [ ] https://www.clinica529.com/services/suturas-heridas  — cambiada 2026-10-06 · descubierta sin indexar · 0 impr.
-- [ ] https://www.clinica529.com/en/services/vacunas  — cambiada 2026-10-06 · rastreada 2026-09-24 · rastreada sin indexar · 11 impr.
-- [ ] https://www.clinica529.com/en/blog/examen-dot-cdl-camioneros-houston  — cambiada 2026-10-06 · descubierta sin indexar · 2 impr.
-- [ ] https://www.clinica529.com/en/blog  — cambiada 2026-10-06 · descubierta sin indexar · 0 impr.
+- [ ] https://www.clinica529.com/services/curacion-heridas  — cambiada 2026-10-06 · rastreada 2026-07-20 · rastreada sin indexar · 36 impr.
+- [ ] https://www.clinica529.com/blog  — cambiada 2026-10-06 · rastreada 2026-09-19 · indexada · 12 impr.
+- [ ] https://www.clinica529.com/services/suturas-heridas  — cambiada 2026-10-06 · desconocida · 0 impr.
+- [ ] https://www.clinica529.com/en/services/vacunas  — cambiada 2026-10-06 · rastreada 2026-09-24 · indexada · 42 impr.
+- [ ] https://www.clinica529.com/en/blog/examen-dot-cdl-camioneros-houston  — cambiada 2026-10-06 · descubierta sin indexar · 20 impr.
+- [ ] https://www.clinica529.com/en/services/prueba-tuberculosis  — cambiada 2026-10-06 · descubierta sin indexar · 18 impr.
+- [ ] https://www.clinica529.com/en/blog  — cambiada 2026-10-06 · desconocida · 9 impr.
+- [ ] https://www.clinica529.com/en/services/suturas-heridas  — cambiada 2026-10-06 · rastreada 2026-07-20 · rastreada sin indexar · 8 impr.
 - [ ] https://www.clinica529.com/en/blog/laboratorio-clinico-houston-analisis-sangre  — cambiada 2026-10-06 · descubierta sin indexar · 0 impr.
-- [ ] https://www.clinica529.com/en/services/prueba-tuberculosis  — cambiada 2026-10-06 · desconocida · 0 impr.
-- [ ] https://www.clinica529.com/en/services/suturas-heridas  — cambiada 2026-10-06 · rastreada 2026-07-20 · rastreada sin indexar · 0 impr.
-- [ ] https://www.clinica529.com/services/cirugias-menores  — cambiada 2026-12-04 · descubierta sin indexar · pedida 2026-12-04 · 5 impr.
+- [ ] https://www.clinica529.com/services/examen-alcohol-drogas  — cambiada 2026-10-06 · descubierta sin indexar · pedida 2026-10-13 · 49 impr.
 
 ## Tanda 124
 
-- [ ] https://www.clinica529.com/services/ultrasonido  — cambiada 2026-11-28 · desconocida · pedida 2026-12-03 · 4 impr.
-- [ ] https://www.clinica529.com/services/examen-alcohol-drogas  — cambiada 2026-10-06 · descubierta sin indexar · pedida 2026-10-13 · 3 impr.
-- [ ] https://www.clinica529.com/services/examen-heces  — cambiada 2026-10-15 · descubierta sin indexar · pedida 2026-10-19 · 3 impr.
-- [ ] https://www.clinica529.com/services/examenes-inmigracion  — cambiada 2026-11-27 · desconocida · pedida 2026-11-28 · 1 impr.
-- [ ] https://www.clinica529.com/en/services/sueros-vitaminados  — cambiada 2026-11-03 · desconocida · pedida 2026-11-04 · 5 impr.
-- [ ] https://www.clinica529.com/en/services/enfermedades-transmision-sexual  — cambiada 2026-10-15 · desconocida · pedida 2026-10-16 · 3 impr.
-- [ ] https://www.clinica529.com/en/services/examen-heces  — cambiada 2026-10-15 · descubierta sin indexar · pedida 2026-10-19 · 2 impr.
-- [ ] https://www.clinica529.com/en/services/prueba-embarazo  — cambiada 2026-10-23 · rastreada 2026-09-17 · rastreada sin indexar · pedida 2026-10-25 · 1 impr.
-- [ ] https://www.clinica529.com/en/services/anticonceptivos  — cambiada 2026-10-23 · descubierta sin indexar · pedida 2026-10-26 · 0 impr.
-- [ ] https://www.clinica529.com/en/services/examenes-sangre  — cambiada 2026-11-28 · desconocida · pedida 2026-11-30 · 0 impr.
+- [ ] https://www.clinica529.com/services/ultrasonido  — cambiada 2026-11-28 · descubierta sin indexar · pedida 2026-12-03 · 47 impr.
+- [ ] https://www.clinica529.com/services/cirugias-menores  — cambiada 2026-12-04 · descubierta sin indexar · pedida 2026-12-04 · 24 impr.
+- [ ] https://www.clinica529.com/services/examen-heces  — cambiada 2026-10-15 · desconocida · pedida 2026-10-19 · 11 impr.
+- [ ] https://www.clinica529.com/services/examenes-inmigracion  — cambiada 2026-11-27 · descubierta sin indexar · pedida 2026-11-28 · 6 impr.
+- [ ] https://www.clinica529.com/en/services/sueros-vitaminados  — cambiada 2026-11-03 · descubierta sin indexar · pedida 2026-11-04 · 43 impr.
+- [ ] https://www.clinica529.com/en/services/examen-heces  — cambiada 2026-10-15 · descubierta sin indexar · pedida 2026-10-19 · 31 impr.
+- [ ] https://www.clinica529.com/en/services/unas-encarnadas  — cambiada 2026-11-28 · descubierta sin indexar · pedida 2026-12-03 · 11 impr.
+- [ ] https://www.clinica529.com/en/services/examenes-sangre  — cambiada 2026-11-28 · descubierta sin indexar · pedida 2026-11-30 · 7 impr.
+- [ ] https://www.clinica529.com/en/services/ultrasonido  — cambiada 2026-11-28 · desconocida · pedida 2026-12-03 · 6 impr.
+- [ ] https://www.clinica529.com/en/services/enfermedades-transmision-sexual  — cambiada 2026-10-15 · desconocida · pedida 2026-10-16 · 5 impr.
 
 ## Tanda 125
 
-- [ ] https://www.clinica529.com/en/services/infecciones-urinarias  — cambiada 2026-11-28 · descubierta sin indexar · pedida 2026-11-30 · 0 impr.
-- [ ] https://www.clinica529.com/en/services/prueba-strep  — cambiada 2026-11-28 · desconocida · pedida 2026-12-06 · 0 impr.
-- [ ] https://www.clinica529.com/en/services/salud-hombre  — cambiada 2026-11-28 · descubierta sin indexar · pedida 2026-11-30 · 0 impr.
-- [ ] https://www.clinica529.com/en/services/tiroides  — cambiada 2026-12-04 · descubierta sin indexar · pedida 2026-12-04 · 0 impr.
-- [ ] https://www.clinica529.com/en/services/ultrasonido  — cambiada 2026-11-28 · descubierta sin indexar · pedida 2026-12-03 · 0 impr.
-- [ ] https://www.clinica529.com/en/services/unas-encarnadas  — cambiada 2026-11-28 · descubierta sin indexar · pedida 2026-12-03 · 0 impr.
+- [ ] https://www.clinica529.com/en/services/prueba-embarazo  — cambiada 2026-10-23 · rastreada 2026-09-17 · rastreada sin indexar · pedida 2026-10-25 · 4 impr.
+- [ ] https://www.clinica529.com/en/services/tiroides  — cambiada 2026-12-04 · desconocida · pedida 2026-12-04 · 2 impr.
+- [ ] https://www.clinica529.com/en/services/prueba-strep  — cambiada 2026-11-28 · descubierta sin indexar · pedida 2026-12-06 · 1 impr.
+- [ ] https://www.clinica529.com/en/services/anticonceptivos  — cambiada 2026-10-23 · descubierta sin indexar · pedida 2026-10-26 · 0 impr.
+- [ ] https://www.clinica529.com/en/services/infecciones-urinarias  — cambiada 2026-11-28 · desconocida · pedida 2026-11-30 · 0 impr.
+- [ ] https://www.clinica529.com/en/services/salud-hombre  — cambiada 2026-11-28 · desconocida · pedida 2026-11-30 · 0 impr.
 
 ## Historial (tandas pedidas)
 
