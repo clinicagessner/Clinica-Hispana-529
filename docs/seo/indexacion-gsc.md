@@ -13,6 +13,11 @@ Español antes que inglés y, a igualdad, más impresiones primero. Las indexada
 1 no indexadas pedidas hace menos de 14 días quedan fuera hasta que se cumpla el plazo (la primera vuelve el 2026-12-25).
 <!-- /tandas:auto -->
 
+## Tanda 126 — cambios del 2026-12-21 (post del blog semanal)  📨 ENVIADA 21/12/2026
+
+- [ ] https://www.clinica529.com/blog/vacuna-gripe-diciembre-enero-todavia-sirve  — cambiada 2026-12-21
+- [ ] https://www.clinica529.com/en/blog/vacuna-gripe-diciembre-enero-todavia-sirve  — cambiada 2026-12-21
+
 ## Tanda 123
 
 - [ ] https://www.clinica529.com/services/curacion-heridas  — cambiada 2026-10-06 · rastreada 2026-07-20 · rastreada sin indexar · 36 impr.
