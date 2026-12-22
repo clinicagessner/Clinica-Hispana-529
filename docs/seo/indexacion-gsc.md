@@ -6,19 +6,14 @@ poner `✅ PEDIDA dd/mm/aaaa` en su encabezado. Límite: 10 peticiones al día p
 Propiedad: `https://www.clinica529.com/`, cuenta **clinicafamiliar529@gmail.com**.
 
 <!-- tandas:auto -->
-**Estado (actualizado 2026-12-21; URL Inspection API, datos de hoy 2026-12-21):** 81 de 106 URLs del sitemap indexadas · 25 sin indexar (13 descubierta sin indexar · 9 desconocida · 3 rastreada sin indexar).
+**Estado (actualizado 2026-12-22; URL Inspection API, datos ANTIGUOS del 2026-12-21: antiguos (2026-12-21): --sin-fetch):** 81 de 108 URLs del sitemap indexadas · 27 sin indexar (13 descubierta sin indexar · 9 desconocida · 3 rastreada sin indexar · 2 sin datos).
 
 **Orden** (`playbook/toolkit/indexacion-tandas.py`): primero las 9 páginas cambiadas en git después del último rastreo de Google y no pedidas desde el cambio; después las 17 no indexadas no pedidas en los últimos 14 días.
 Español antes que inglés y, a igualdad, más impresiones primero. Las indexadas sin cambios no entran; las tandas fijas (`📨 ENVIADA`, "cambios del …") van primero tal cual y las `✅ PEDIDA` pasan al historial.
-1 no indexadas pedidas hace menos de 14 días quedan fuera hasta que se cumpla el plazo (la primera vuelve el 2026-12-25).
+3 no indexadas pedidas hace menos de 14 días quedan fuera hasta que se cumpla el plazo (la primera vuelve el 2026-12-25).
 <!-- /tandas:auto -->
 
-## Tanda 126 — cambios del 2026-12-21 (post del blog semanal)  📨 ENVIADA 21/12/2026  ✅ PEDIDA 21/12/2026
-
-- [x] https://www.clinica529.com/blog/vacuna-gripe-diciembre-enero-todavia-sirve  — cambiada 2026-12-21
-- [x] https://www.clinica529.com/en/blog/vacuna-gripe-diciembre-enero-todavia-sirve  — cambiada 2026-12-21
-
-## Tanda 123
+## Tanda 127
 
 - [ ] https://www.clinica529.com/services/curacion-heridas  — cambiada 2026-10-06 · rastreada 2026-07-20 · rastreada sin indexar · 36 impr.
 - [ ] https://www.clinica529.com/blog  — cambiada 2026-10-06 · rastreada 2026-09-19 · indexada · 12 impr.
@@ -31,7 +26,7 @@ Español antes que inglés y, a igualdad, más impresiones primero. Las indexada
 - [ ] https://www.clinica529.com/en/blog/laboratorio-clinico-houston-analisis-sangre  — cambiada 2026-10-06 · descubierta sin indexar · 0 impr.
 - [ ] https://www.clinica529.com/services/examen-alcohol-drogas  — cambiada 2026-10-06 · descubierta sin indexar · pedida 2026-10-13 · 49 impr.
 
-## Tanda 124
+## Tanda 128
 
 - [ ] https://www.clinica529.com/services/ultrasonido  — cambiada 2026-11-28 · descubierta sin indexar · pedida 2026-12-03 · 47 impr.
 - [ ] https://www.clinica529.com/services/cirugias-menores  — cambiada 2026-12-04 · descubierta sin indexar · pedida 2026-12-04 · 24 impr.
@@ -44,7 +39,7 @@ Español antes que inglés y, a igualdad, más impresiones primero. Las indexada
 - [ ] https://www.clinica529.com/en/services/ultrasonido  — cambiada 2026-11-28 · desconocida · pedida 2026-12-03 · 6 impr.
 - [ ] https://www.clinica529.com/en/services/enfermedades-transmision-sexual  — cambiada 2026-10-15 · desconocida · pedida 2026-10-16 · 5 impr.
 
-## Tanda 125
+## Tanda 129
 
 - [ ] https://www.clinica529.com/en/services/prueba-embarazo  — cambiada 2026-10-23 · rastreada 2026-09-17 · rastreada sin indexar · pedida 2026-10-25 · 4 impr.
 - [ ] https://www.clinica529.com/en/services/tiroides  — cambiada 2026-12-04 · desconocida · pedida 2026-12-04 · 2 impr.
@@ -333,3 +328,8 @@ Español antes que inglés y, a igualdad, más impresiones primero. Las indexada
 
 - [x] https://www.clinica529.com/blog/vitamina-d-baja-invierno-senales-analisis-sangre  — cambiada 2026-12-14
 - [x] https://www.clinica529.com/en/blog/vitamina-d-baja-invierno-senales-analisis-sangre  — cambiada 2026-12-14
+
+## Tanda 126 — cambios del 2026-12-21 (post del blog semanal)  📨 ENVIADA 21/12/2026  ✅ PEDIDA 21/12/2026
+
+- [x] https://www.clinica529.com/blog/vacuna-gripe-diciembre-enero-todavia-sirve  — cambiada 2026-12-21
+- [x] https://www.clinica529.com/en/blog/vacuna-gripe-diciembre-enero-todavia-sirve  — cambiada 2026-12-21
