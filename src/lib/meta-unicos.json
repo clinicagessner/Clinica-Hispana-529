@@ -1,0 +1,136 @@
+{
+ "es|services|condiciones-cronicas": {
+  "d": "Control de diabetes, hipertensión y dislipidemias en la FM 529, Houston. Laboratorio y seguimiento en español, con precios accesibles."
+ },
+ "en|services|condiciones-cronicas": {
+  "d": "Diabetes, hypertension and dyslipidemia management on FM 529, Houston. Lab work and follow-up in Spanish, with affordable pricing."
+ },
+ "es|services|tiroides": {
+  "d": "Exámenes y tratamiento de la tiroides en la FM 529, Houston. Pruebas de laboratorio y control en español, con precios accesibles."
+ },
+ "en|services|tiroides": {
+  "d": "Thyroid testing and treatment on FM 529, Houston. Lab tests and follow-up in Spanish, with affordable pricing."
+ },
+ "es|services|alergias": {
+  "d": "Exámenes y tratamiento de alergias en la FM 529, Houston. Diagnóstico y manejo en español, con precios accesibles."
+ },
+ "en|services|alergias": {
+  "d": "Allergy testing and treatment on FM 529, Houston. Diagnosis and management in Spanish, with affordable pricing."
+ },
+ "es|services|enfermedades-respiratorias": {
+  "t": "Pruebas de Flu y COVID y Enfermedades Respiratorias | Clínica 529",
+  "d": "Pruebas de flu y COVID y tratamiento de enfermedades respiratorias en la FM 529, Houston. Sin cita previa, en español."
+ },
+ "en|services|enfermedades-respiratorias": {
+  "t": "Flu & COVID Testing and Respiratory Illness Care | Clínica 529",
+  "d": "Flu and COVID testing and respiratory illness treatment on FM 529, Houston. Walk-ins welcome, in Spanish."
+ },
+ "en|services|examen-fisico-escolar": {
+  "d": "School and sports physical exams on FM 529, Houston. Fast, in Spanish, with affordable pricing."
+ },
+ "en|services|prueba-embarazo": {
+  "d": "Pregnancy testing and confirmation on FM 529, Houston. Reliable tests and guidance in Spanish, with affordable pricing."
+ },
+ "es|services|anticonceptivos": {
+  "d": "Tratamientos anticonceptivos en la FM 529, Houston: orientación, pastillas e inyección. En español, con precios accesibles."
+ },
+ "en|services|anticonceptivos": {
+  "d": "Contraceptive methods on FM 529, Houston: guidance, pills and injection. In Spanish, with affordable pricing."
+ },
+ "es|services|extraccion-implantes": {
+  "d": "Extracción de implantes subdérmicos en la FM 529, Houston, procedimiento seguro y en español. Con precios accesibles."
+ },
+ "en|services|extraccion-implantes": {
+  "d": "Subdermal implant removal on FM 529, Houston, a safe procedure in Spanish. With affordable pricing."
+ },
+ "es|services|examenes-sangre": {
+  "d": "Análisis de sangre en la FM 529, Houston: biometría, química, glucosa, colesterol y más. Resultados en español, con precios accesibles."
+ },
+ "en|services|examenes-sangre": {
+  "d": "Blood tests on FM 529, Houston: CBC, chemistry, glucose, cholesterol and more. Results in Spanish, with affordable pricing."
+ },
+ "es|services|examen-heces": {
+  "d": "Exámenes de heces fecales en la FM 529, Houston. Detección de parásitos e infecciones, en español, con precios accesibles."
+ },
+ "en|services|examen-heces": {
+  "d": "Stool tests on FM 529, Houston. Detection of parasites and infections, in Spanish, with affordable pricing."
+ },
+ "es|services|prueba-strep": {
+  "d": "Prueba de estreptococo (strep test) en la FM 529, Houston. Resultado rápido y tratamiento en español, con precios accesibles."
+ },
+ "en|services|prueba-strep": {
+  "d": "Strep test on FM 529, Houston. Fast result and treatment in Spanish, with affordable pricing."
+ },
+ "es|services|prueba-tuberculosis": {
+  "d": "Examen de tuberculosis (TB/PPD) en la FM 529, Houston. Para trabajo y escuela, en español, con precios accesibles."
+ },
+ "en|services|prueba-tuberculosis": {
+  "d": "Tuberculosis (TB/PPD) test on FM 529, Houston. For work and school, in Spanish, with affordable pricing."
+ },
+ "es|services|enfermedades-transmision-sexual": {
+  "d": "Pruebas de ETS/STD confidenciales en la FM 529, Houston. Resultados y tratamiento en español, con precios accesibles."
+ },
+ "en|services|enfermedades-transmision-sexual": {
+  "d": "Confidential STD testing on FM 529, Houston. Results and treatment in Spanish, with affordable pricing."
+ },
+ "es|services|examen-alcohol-drogas": {
+  "d": "Exámenes de alcohol y drogas en la FM 529, Houston. Para empleo y trámites, en español, con precios accesibles."
+ },
+ "en|services|examen-alcohol-drogas": {
+  "d": "Alcohol and drug testing on FM 529, Houston. For employment and paperwork, in Spanish, with affordable pricing."
+ },
+ "es|services|electrocardiograma": {
+  "d": "Electrocardiograma EKG en la FM 529, Houston, rápido y sin dolor. Resultados y atención en español, con precios accesibles."
+ },
+ "en|services|electrocardiograma": {
+  "d": "Electrocardiogram EKG on FM 529, Houston, fast and painless. Results and care in Spanish, with affordable pricing."
+ },
+ "es|services|ultrasonido": {
+  "d": "Ultrasonido y ecografía en la FM 529, Houston: abdominal, pélvico y de embarazo. En español, con precios accesibles."
+ },
+ "en|services|ultrasonido": {
+  "d": "Ultrasound and sonography on FM 529, Houston: abdominal, pelvic and pregnancy. In Spanish, with affordable pricing."
+ },
+ "es|services|examenes-inmigracion": {
+  "d": "Examen médico de inmigración I-693 en la FM 529, Houston con médico autorizado por USCIS. Vacunas y formulario sellado."
+ },
+ "en|services|examenes-inmigracion": {
+  "d": "I-693 immigration medical exam on FM 529, Houston with a USCIS-authorized physician. Vaccines and sealed form."
+ },
+ "es|services|vacunas": {
+  "d": "Vacunas de flu y toxoide tetánico en la FM 529, Houston. Aplicación por personal médico en español, con precios accesibles."
+ },
+ "en|services|vacunas": {
+  "d": "Flu and tetanus vaccines on FM 529, Houston. Administered by medical staff in Spanish, with affordable pricing."
+ },
+ "es|services|suturas-heridas": {
+  "d": "Suturas de heridas en la FM 529, Houston. Cierre de cortes y heridas en español, con precios accesibles."
+ },
+ "en|services|suturas-heridas": {
+  "d": "Wound suturing on FM 529, Houston. Closing cuts and wounds in Spanish, with affordable pricing."
+ },
+ "es|services|curacion-heridas": {
+  "d": "Cura y curación de heridas en la FM 529, Houston. Limpieza y vendajes en español, con precios accesibles."
+ },
+ "en|services|curacion-heridas": {
+  "d": "Wound care on FM 529, Houston. Cleaning and dressings in Spanish, with affordable pricing."
+ },
+ "es|services|cirugias-menores": {
+  "d": "Cirugías menores en la FM 529, Houston: lunares, quistes y lipomas. Procedimiento ambulatorio en español, con precios accesibles."
+ },
+ "en|services|cirugias-menores": {
+  "d": "Minor surgery on FM 529, Houston: moles, cysts and lipomas. Outpatient procedure in Spanish, with affordable pricing."
+ },
+ "es|services|drenaje-abscesos": {
+  "d": "Drenaje de abscesos en la FM 529, Houston. Tratamiento de infecciones de piel en español, con precios accesibles."
+ },
+ "en|services|drenaje-abscesos": {
+  "d": "Abscess drainage on FM 529, Houston. Treatment of skin infections in Spanish, with affordable pricing."
+ },
+ "es|services|unas-encarnadas": {
+  "d": "Extracción de uñas encarnadas en la FM 529, Houston. Procedimiento con anestesia local en español, con precios accesibles."
+ },
+ "en|services|unas-encarnadas": {
+  "d": "Ingrown toenail removal on FM 529, Houston. Procedure with local anesthesia in Spanish, with affordable pricing."
+ }
+}
