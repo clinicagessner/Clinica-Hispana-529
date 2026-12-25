@@ -13,18 +13,18 @@ Español antes que inglés y, a igualdad, más impresiones primero. Las indexada
 2 no indexadas pedidas hace menos de 14 días quedan fuera hasta que se cumpla el plazo (la primera vuelve el 2027-01-04).
 <!-- /tandas:auto -->
 
-## Tanda 130 — cambios del 2026-12-24 (títulos y metas propios, FAQ de portada y textos por orden de Randy)  📨 ENVIADA 25/12/2026
+## Tanda 130 — cambios del 2026-12-24 (títulos y metas propios, FAQ de portada y textos por orden de Randy)  📨 ENVIADA 25/12/2026  ✅ PEDIDA 25/12/2026
 
-- [ ] https://www.clinica529.com/services/examenes-sangre  — cambiada 2026-12-24
-- [ ] https://www.clinica529.com/en/services/extraccion-implantes  — cambiada 2026-12-24
-- [ ] https://www.clinica529.com/services/enfermedades-respiratorias  — cambiada 2026-12-24
-- [ ] https://www.clinica529.com/services/enfermedades-transmision-sexual  — cambiada 2026-12-24
-- [ ] https://www.clinica529.com/services/extraccion-implantes  — cambiada 2026-12-24
-- [ ] https://www.clinica529.com/en/services/alergias  — cambiada 2026-12-24
-- [ ] https://www.clinica529.com/en/services/drenaje-abscesos  — cambiada 2026-12-24
-- [ ] https://www.clinica529.com/en/services/vacunas  — cambiada 2026-12-24
-- [ ] https://www.clinica529.com/services/electrocardiograma  — cambiada 2026-12-24
-- [ ] https://www.clinica529.com/services/tiroides  — cambiada 2026-12-24
+- [x] https://www.clinica529.com/services/examenes-sangre  — cambiada 2026-12-24
+- [x] https://www.clinica529.com/en/services/extraccion-implantes  — cambiada 2026-12-24
+- [x] https://www.clinica529.com/services/enfermedades-respiratorias  — cambiada 2026-12-24
+- [x] https://www.clinica529.com/services/enfermedades-transmision-sexual  — cambiada 2026-12-24
+- [x] https://www.clinica529.com/services/extraccion-implantes  — cambiada 2026-12-24
+- [x] https://www.clinica529.com/en/services/alergias  — cambiada 2026-12-24
+- [x] https://www.clinica529.com/en/services/drenaje-abscesos  — cambiada 2026-12-24
+- [x] https://www.clinica529.com/en/services/vacunas  — cambiada 2026-12-24
+- [x] https://www.clinica529.com/services/electrocardiograma  — cambiada 2026-12-24
+- [x] https://www.clinica529.com/services/tiroides  — cambiada 2026-12-24
 
 ## Tanda 131
 
