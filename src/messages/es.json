@@ -66,7 +66,7 @@
   },
   "testimonials": {
     "title": "Reseñas de Pacientes en Houston",
-    "subtitle": "Testimonios reales de Google Reviews de nuestra clínica hispana",
+    "subtitle": "Testimonios reales de Google Reviews de Clínica 529",
     "leaveReview": "Dejar una Reseña",
     "verifiedReview": "Reseña verificada de Google",
     "rating": "calificación",
@@ -98,12 +98,12 @@
       "hoursWeekday": "Lunes a Sábado: 9:00 AM - 9:00 PM",
       "hoursWeekend": "Domingo: 9:00 AM - 5:00 PM",
       "email": "Correo",
-      "footerNote": "Estamos ubicados en el corazón de Houston, con fácil acceso y estacionamiento gratuito."
+      "footerNote": "Nos encuentras en la FM 529, Houston, con fácil acceso y estacionamiento gratuito."
     }
   },
   "faq": {
     "title": "Preguntas Frecuentes sobre Nuestra Clínica Hispana",
-    "subtitle": "Respuestas a las preguntas más comunes sobre servicios médicos en Houston",
+    "subtitle": "Dudas frecuentes sobre la atención en Clínica 529",
     "q1": "¿Tengo que pedir cita para que me atiendan en FM 529?",
     "a1": "No hace falta. Entra a 15003 FM 529, Suite B, cualquier día desde las 9 de la mañana: de lunes a sábado seguimos hasta las 9 de la noche y el domingo hasta las 5 de la tarde. Si quieres avisar antes, llama o escribe por WhatsApp al (281) 694-7250.",
     "q2": "¿Me atienden si no tengo seguro médico?",
@@ -145,7 +145,7 @@
     "call": "Llamar"
   },
   "footer": {
-    "tagline": "Su clínica hispana en Houston, TX: su salud es nuestra prioridad",
+    "tagline": "Clínica 529: su salud es nuestra prioridad",
     "quickLinks": "Enlaces Rápidos",
     "contactInfo": "Información de Contacto",
     "followUs": "Síguenos",
@@ -234,7 +234,7 @@
   },
   "blog": {
     "title": "Blog de Salud",
-    "subtitle": "Consejos de salud, noticias y actualizaciones de nuestra clínica",
+    "subtitle": "Consejos de salud y novedades de Clínica 529",
     "metaTitle": "Blog de Salud en Español, Houston",
     "metaDescription": "Guías de salud en español del equipo médico de Clínica Hispana Familiar 529: diabetes, I-693, examen DOT, análisis y salud de la mujer.",
     "featured": "Destacado",
@@ -247,13 +247,13 @@
     "updated": "Actualizado el",
     "relatedPosts": "Artículos Relacionados",
     "ctaTitle": "¿Necesita atención médica?",
-    "ctaDescription": "Estamos aquí para ayudarle. Llame ahora para agendar su cita o visite nuestra clínica sin cita previa.",
+    "ctaDescription": "Clínica 529 le ayuda hoy: llame o venga a la FM 529, Houston sin cita.",
     "callNow": "Llamar ahora:"
   },
   "promotions": {
     "eyebrow": "Promociones",
     "title": "Promociones y Paquetes de Salud",
-    "subtitle": "Aproveche nuestros paquetes médicos a precios accesibles en Houston, TX. Atención 100% en español, sin cita previa y sin necesidad de seguro.",
+    "subtitle": "Paquetes médicos de Clínica 529 a precios accesibles. En la FM 529, Houston atendemos en español, sin cita ni seguro.",
     "viewAll": "Ver todas las promociones",
     "viewPromotion": "Ver promoción",
     "viewDetail": "Ver detalles",
@@ -272,18 +272,18 @@
     "reviewsSuffix": "+ reseñas en Google",
     "pageEyebrow": "Promociones",
     "pageTitle": "Promociones de Nuestra Clínica Hispana en Houston",
-    "pageSubtitle": "Paquetes médicos a precios accesibles. Atención 100% en español, sin cita previa y sin necesidad de seguro.",
+    "pageSubtitle": "Paquetes a buen precio en Clínica 529: en español, sin cita y sin seguro.",
     "faqTitle": "Preguntas frecuentes sobre las promociones",
     "faq": {
       "q1": "¿Hasta cuándo están disponibles las promociones?",
-      "a1": "Nuestras promociones son por tiempo limitado y los precios pueden cambiar. Le recomendamos llamarnos o escribirnos para confirmar la disponibilidad y agendar su cita.",
+      "a1": "Promociones por tiempo limitado en Clínica 529. Confirme precio por teléfono antes de visitar la FM 529, Houston.",
       "q2": "¿Necesito cita o seguro médico?",
-      "a2": "No necesita seguro médico. Atendemos sin cita previa y también puede agendar con anticipación. Manejamos precios accesibles de pago directo.",
+      "a2": "Sin seguro en Clínica 529: pago directo. Sin cita en la FM 529, Houston, o agende si prefiere.",
       "q3": "¿Cómo reservo una promoción?",
-      "a3": "Puede llamarnos, usar el botón Cómo llegar para visitarnos, o llenar el formulario de contacto y nuestro equipo se comunicará con usted para coordinar su cita."
+      "a3": "Llame a Clínica 529, use el botón Cómo llegar hacia la FM 529, Houston o llene el formulario y le contactamos."
     },
     "formTitle": "¿Le interesa una promoción? Escríbanos",
-    "formSubtitle": "Déjenos sus datos y le contactamos para agendar su cita.",
+    "formSubtitle": "Deje sus datos y Clínica 529 le llama para agendar.",
     "metaTitle": "Promociones y Chequeos en Houston",
     "metaDescription": "Promociones vigentes en Clínica Hispana Familiar 529: chequeo de la mujer con Papanicolaou, chequeo del hombre, análisis de sangre y chequeo general."
   },
