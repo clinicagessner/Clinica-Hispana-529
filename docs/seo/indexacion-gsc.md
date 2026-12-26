@@ -13,18 +13,18 @@ Español antes que inglés y, a igualdad, más impresiones primero. Las indexada
 2 no indexadas pedidas hace menos de 14 días quedan fuera hasta que se cumpla el plazo (la primera vuelve el 2027-01-04).
 <!-- /tandas:auto -->
 
-## Tanda 134 — cambios del 2026-12-25 (texto propio por clínica (tarjetas, walk-in, plantilla) y metas)  📨 ENVIADA 26/12/2026
+## Tanda 134 — cambios del 2026-12-25 (texto propio por clínica (tarjetas, walk-in, plantilla) y metas)  📨 ENVIADA 26/12/2026  ✅ PEDIDA 26/12/2026
 
-- [ ] https://www.clinica529.com/  — cambiada 2026-12-25
-- [ ] https://www.clinica529.com/en  — cambiada 2026-12-25
-- [ ] https://www.clinica529.com/services  — cambiada 2026-12-25
-- [ ] https://www.clinica529.com/en/services  — cambiada 2026-12-25
-- [ ] https://www.clinica529.com/services/sueros-vitaminados  — cambiada 2026-12-25
-- [ ] https://www.clinica529.com/services/examen-dot  — cambiada 2026-12-25
-- [ ] https://www.clinica529.com/services/ginecologia  — cambiada 2026-12-25
-- [ ] https://www.clinica529.com/services/prueba-embarazo  — cambiada 2026-12-25
-- [ ] https://www.clinica529.com/en/services/ginecologia  — cambiada 2026-12-25
-- [ ] https://www.clinica529.com/promociones  — cambiada 2026-12-25
+- [x] https://www.clinica529.com/  — cambiada 2026-12-25
+- [x] https://www.clinica529.com/en  — cambiada 2026-12-25
+- [x] https://www.clinica529.com/services  — cambiada 2026-12-25
+- [x] https://www.clinica529.com/en/services  — cambiada 2026-12-25
+- [x] https://www.clinica529.com/services/sueros-vitaminados  — cambiada 2026-12-25
+- [x] https://www.clinica529.com/services/examen-dot  — cambiada 2026-12-25
+- [x] https://www.clinica529.com/services/ginecologia  — cambiada 2026-12-25
+- [x] https://www.clinica529.com/services/prueba-embarazo  — cambiada 2026-12-25
+- [x] https://www.clinica529.com/en/services/ginecologia  — cambiada 2026-12-25
+- [x] https://www.clinica529.com/promociones  — cambiada 2026-12-25
 
 ## Tanda 140 — cambios del 2026-12-25 (cabecera y FAQ de promociones)
 
