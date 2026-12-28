@@ -15,6 +15,8 @@ Español antes que inglés y, a igualdad, más impresiones primero. Las indexada
 
 ## Tanda 146 — cambios del 2026-12-28 (devueltas por error de GSC el 27/12)  📨 ENVIADA 28/12/2026
 
+- [ ] https://www.clinica529.com/blog/dejar-fumar-vapear-ano-nuevo-cambios-cuerpo  — post nuevo 2026-12-28 (blog semanal)
+- [ ] https://www.clinica529.com/en/blog/dejar-fumar-vapear-ano-nuevo-cambios-cuerpo  — post nuevo 2026-12-28 (blog semanal)
 - [ ] https://www.clinica529.com/services/vacunas  — cambiada 2026-12-28
 - [ ] https://www.clinica529.com/services/curacion-heridas  — cambiada 2026-12-25 · rastreada 2026-07-20 · rastreada sin indexar · 32 impr.
 - [ ] https://www.clinica529.com/services/prueba-strep  — cambiada 2026-12-25 · rastreada 2026-11-24 · indexada · pedida 2026-12-06 · 31 impr.
@@ -23,8 +25,10 @@ Español antes que inglés y, a igualdad, más impresiones primero. Las indexada
 - [ ] https://www.clinica529.com/services/cirugias-menores  — cambiada 2026-12-25 · desconocida · pedida 2026-12-04 · 23 impr.
 - [ ] https://www.clinica529.com/services/examen-heces  — cambiada 2026-12-25 · descubierta sin indexar · pedida 2026-10-19 · 11 impr.
 - [ ] https://www.clinica529.com/services/farmacia  — cambiada 2026-12-25 · rastreada 2026-10-28 · indexada · pedida 2026-12-11 · 8 impr.
-- [ ] https://www.clinica529.com/services/examenes-inmigracion  — cambiada 2026-12-25 · descubierta sin indexar · pedida 2026-11-28 · 6 impr.
-- [ ] https://www.clinica529.com/services/suturas-heridas  — cambiada 2026-12-25 · descubierta sin indexar · 0 impr.
+## Tanda 151 — cambios del 2026-12-28 (devueltas de la tanda enviada el 28/12 para dejar sitio al post nuevo)
+
+- [ ] https://www.clinica529.com/services/examenes-inmigracion  — cambiada 2026-12-28
+- [ ] https://www.clinica529.com/services/suturas-heridas  — cambiada 2026-12-28
 
 ## Tanda 147
 
