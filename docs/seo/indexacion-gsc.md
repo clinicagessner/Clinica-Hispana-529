@@ -13,18 +13,22 @@ Español antes que inglés y, a igualdad, más impresiones primero. Las indexada
 2 no indexadas pedidas hace menos de 14 días quedan fuera hasta que se cumpla el plazo (la primera vuelve el 2027-01-04).
 <!-- /tandas:auto -->
 
-## Tanda 140 — cambios del 2026-12-25 (cabecera y FAQ de promociones)  📨 ENVIADA 27/12/2026
+## Tanda 146 — cambios del 2026-12-28 (devueltas por error de GSC el 27/12)
 
-- [ ] https://www.clinica529.com/en/promociones  — cambiada 2026-12-25
-- [ ] https://www.clinica529.com  — cambiada 2026-12-27 · rastreada 2026-12-20 · indexada · pedida 2026-12-26 · 12533 impr.
-- [ ] https://www.clinica529.com/services/examen-fisico-escolar  — cambiada 2026-12-25 · rastreada 2026-11-04 · indexada · pedida 2026-10-13 · 185 impr.
-- [ ] https://www.clinica529.com/services/anticonceptivos  — cambiada 2026-12-25 · rastreada 2026-12-18 · indexada · pedida 2026-10-25 · 102 impr.
-- [ ] https://www.clinica529.com/services/vacunas  — cambiada 2026-12-25 · rastreada 2026-11-22 · indexada · pedida 2026-10-13 · 99 impr.
-- [ ] https://www.clinica529.com/services/drenaje-abscesos  — cambiada 2026-12-25 · rastreada 2026-12-04 · indexada · pedida 2026-10-13 · 97 impr.
-- [ ] https://www.clinica529.com/services/condiciones-cronicas  — cambiada 2026-12-25 · rastreada 2026-10-30 · indexada · pedida 2026-11-28 · 70 impr.
-- [ ] https://www.clinica529.com/services/alergias  — cambiada 2026-12-25 · rastreada 2026-12-07 · indexada · pedida 2026-12-04 · 53 impr.
-- [ ] https://www.clinica529.com/services/examen-alcohol-drogas  — cambiada 2026-12-25 · descubierta sin indexar · pedida 2026-10-13 · 49 impr.
-- [ ] https://www.clinica529.com/services/ultrasonido  — cambiada 2026-12-25 · descubierta sin indexar · pedida 2026-12-03 · 47 impr.
+- [ ] https://www.clinica529.com/services/vacunas  — cambiada 2026-12-28
+
+## Tanda 140 — cambios del 2026-12-25 (cabecera y FAQ de promociones)  📨 ENVIADA 27/12/2026  ✅ PEDIDA 27/12/2026
+
+- [x] https://www.clinica529.com/en/promociones  — cambiada 2026-12-25
+- [x] https://www.clinica529.com  — cambiada 2026-12-27 · rastreada 2026-12-20 · indexada · pedida 2026-12-26 · 12533 impr.
+- [x] https://www.clinica529.com/services/examen-fisico-escolar  — cambiada 2026-12-25 · rastreada 2026-11-04 · indexada · pedida 2026-10-13 · 185 impr.
+- [x] https://www.clinica529.com/services/anticonceptivos  — cambiada 2026-12-25 · rastreada 2026-12-18 · indexada · pedida 2026-10-25 · 102 impr.
+- [x] https://www.clinica529.com/services/vacunas  — cambiada 2026-12-25 · rastreada 2026-11-22 · indexada · pedida 2026-10-13 · 99 impr.
+- [x] https://www.clinica529.com/services/drenaje-abscesos  — cambiada 2026-12-25 · rastreada 2026-12-04 · indexada · pedida 2026-10-13 · 97 impr.
+- [x] https://www.clinica529.com/services/condiciones-cronicas  — cambiada 2026-12-25 · rastreada 2026-10-30 · indexada · pedida 2026-11-28 · 70 impr.
+- [x] https://www.clinica529.com/services/alergias  — cambiada 2026-12-25 · rastreada 2026-12-07 · indexada · pedida 2026-12-04 · 53 impr.
+- [x] https://www.clinica529.com/services/examen-alcohol-drogas  — cambiada 2026-12-25 · descubierta sin indexar · pedida 2026-10-13 · 49 impr.
+- [x] https://www.clinica529.com/services/ultrasonido  — cambiada 2026-12-25 · descubierta sin indexar · pedida 2026-12-03 · 47 impr.
 
 ## Tanda 141
 
