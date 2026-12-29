@@ -6,49 +6,34 @@ poner `✅ PEDIDA dd/mm/aaaa` en su encabezado. Límite: 10 peticiones al día p
 Propiedad: `https://www.clinica529.com/`, cuenta **clinicafamiliar529@gmail.com**.
 
 <!-- tandas:auto -->
-**Estado (actualizado 2026-12-28; URL Inspection API, datos de hoy 2026-12-28):** 83 de 108 URLs del sitemap indexadas · 25 sin indexar (13 descubierta sin indexar · 9 desconocida · 3 rastreada sin indexar).
+**Estado (actualizado 2026-12-29; URL Inspection API, datos ANTIGUOS del 2026-12-28: antiguos (2026-12-28): --sin-fetch):** 83 de 110 URLs del sitemap indexadas · 27 sin indexar (13 descubierta sin indexar · 9 desconocida · 3 rastreada sin indexar · 2 sin datos).
 
-**Orden** (`playbook/toolkit/indexacion-tandas.py`): primero las 34 páginas cambiadas en git después del último rastreo de Google y no pedidas desde el cambio; después las 3 no indexadas no pedidas en los últimos 14 días.
+**Orden** (`playbook/toolkit/indexacion-tandas.py`): primero las 25 páginas cambiadas en git después del último rastreo de Google y no pedidas desde el cambio; después las 3 no indexadas no pedidas en los últimos 14 días.
 Español antes que inglés y, a igualdad, más impresiones primero. Las indexadas sin cambios no entran; las tandas fijas (`📨 ENVIADA`, "cambios del …") van primero tal cual y las `✅ PEDIDA` pasan al historial.
-2 no indexadas pedidas hace menos de 14 días quedan fuera hasta que se cumpla el plazo (la primera vuelve el 2027-01-10).
+7 no indexadas pedidas hace menos de 14 días quedan fuera hasta que se cumpla el plazo (la primera vuelve el 2027-01-10).
 <!-- /tandas:auto -->
 
-## Tanda 146 — cambios del 2026-12-28 (devueltas por error de GSC el 27/12)  📨 ENVIADA 28/12/2026  ✅ PEDIDA 28/12/2026
-
-- [x] https://www.clinica529.com/blog/dejar-fumar-vapear-ano-nuevo-cambios-cuerpo  — post nuevo 2026-12-28 (blog semanal)
-- [x] https://www.clinica529.com/en/blog/dejar-fumar-vapear-ano-nuevo-cambios-cuerpo  — post nuevo 2026-12-28 (blog semanal)
-- [x] https://www.clinica529.com/services/vacunas  — cambiada 2026-12-28
-- [x] https://www.clinica529.com/services/curacion-heridas  — cambiada 2026-12-25 · rastreada 2026-07-20 · rastreada sin indexar · 32 impr.
-- [x] https://www.clinica529.com/services/prueba-strep  — cambiada 2026-12-25 · rastreada 2026-11-24 · indexada · pedida 2026-12-06 · 31 impr.
-- [x] https://www.clinica529.com/services/prueba-tuberculosis  — cambiada 2026-12-25 · rastreada 2026-11-24 · indexada · 25 impr.
-- [x] https://www.clinica529.com/services/unas-encarnadas  — cambiada 2026-12-25 · rastreada 2026-10-28 · indexada · pedida 2026-12-03 · 25 impr.
-- [x] https://www.clinica529.com/services/cirugias-menores  — cambiada 2026-12-25 · desconocida · pedida 2026-12-04 · 23 impr.
-- [x] https://www.clinica529.com/services/examen-heces  — cambiada 2026-12-25 · descubierta sin indexar · pedida 2026-10-19 · 11 impr.
-- [x] https://www.clinica529.com/services/farmacia  — cambiada 2026-12-25 · rastreada 2026-10-28 · indexada · pedida 2026-12-11 · 8 impr.
-## Tanda 151 — cambios del 2026-12-28 (devueltas de la tanda enviada el 28/12 para dejar sitio al post nuevo)
+## Tanda 151 — cambios del 2026-12-28 (devueltas de la tanda enviada el 28/12 para dejar sitio al post nuevo)  📨 ENVIADA 29/12/2026
 
 - [ ] https://www.clinica529.com/services/examenes-inmigracion  — cambiada 2026-12-28
 - [ ] https://www.clinica529.com/services/suturas-heridas  — cambiada 2026-12-28
-
-## Tanda 147
-
-- [ ] https://www.clinica529.com  — cambiada 2026-12-28 · rastreada 2026-12-28 · indexada · pedida 2026-12-27 · 12741 impr.
-
-## Tanda 148
-
 - [ ] https://www.clinica529.com/en  — cambiada 2026-12-28 · rastreada 2026-12-26 · indexada · pedida 2026-12-26 · 5031 impr.
 - [ ] https://www.clinica529.com/en/services/condiciones-cronicas  — cambiada 2026-12-25 · rastreada 2026-10-16 · indexada · pedida 2026-11-28 · 30 impr.
 - [ ] https://www.clinica529.com/en/services/examen-heces  — cambiada 2026-12-25 · descubierta sin indexar · pedida 2026-10-19 · 30 impr.
 - [ ] https://www.clinica529.com/en/services/examenes-inmigracion  — cambiada 2026-12-25 · rastreada 2026-12-15 · indexada · pedida 2026-11-28 · 28 impr.
-- [ ] https://www.clinica529.com/en/blog/examen-dot-cdl-camioneros-houston  — cambiada 2026-10-06 · desconocida · 17 impr.
 - [ ] https://www.clinica529.com/en/services/prueba-tuberculosis  — cambiada 2026-12-25 · desconocida · 16 impr.
 - [ ] https://www.clinica529.com/en/services/examen-alcohol-drogas  — cambiada 2026-12-25 · rastreada 2026-10-09 · indexada · 12 impr.
 - [ ] https://www.clinica529.com/en/services/enfermedades-respiratorias  — cambiada 2026-12-25 · rastreada 2026-10-30 · indexada · pedida 2026-11-28 · 10 impr.
 - [ ] https://www.clinica529.com/en/services/unas-encarnadas  — cambiada 2026-12-25 · desconocida · pedida 2026-12-03 · 10 impr.
+
+## Tanda 152
+
+- [ ] https://www.clinica529.com  — cambiada 2026-12-28 · rastreada 2026-12-28 · indexada · pedida 2026-12-27 · 12741 impr.
+- [ ] https://www.clinica529.com/en/blog/examen-dot-cdl-camioneros-houston  — cambiada 2026-10-06 · desconocida · 17 impr.
+
+## Tanda 153
+
 - [ ] https://www.clinica529.com/en/blog  — cambiada 2026-10-06 · desconocida · 9 impr.
-
-## Tanda 149
-
 - [ ] https://www.clinica529.com/en/services/examen-fisico-escolar  — cambiada 2026-12-25 · rastreada 2026-11-03 · indexada · 8 impr.
 - [ ] https://www.clinica529.com/en/services/suturas-heridas  — cambiada 2026-12-25 · rastreada 2026-07-20 · rastreada sin indexar · 8 impr.
 - [ ] https://www.clinica529.com/en/services/curacion-heridas  — cambiada 2026-12-25 · rastreada 2026-10-29 · indexada · 7 impr.
@@ -58,10 +43,10 @@ Español antes que inglés y, a igualdad, más impresiones primero. Las indexada
 - [ ] https://www.clinica529.com/en/services/electrocardiograma  — cambiada 2026-12-25 · rastreada 2026-12-15 · indexada · pedida 2026-12-06 · 4 impr.
 - [ ] https://www.clinica529.com/en/services/prueba-embarazo  — cambiada 2026-12-25 · rastreada 2026-09-17 · rastreada sin indexar · pedida 2026-10-25 · 4 impr.
 - [ ] https://www.clinica529.com/en/services/ultrasonido  — cambiada 2026-12-25 · descubierta sin indexar · pedida 2026-12-03 · 3 impr.
+
+## Tanda 154
+
 - [ ] https://www.clinica529.com/en/services/tiroides  — cambiada 2026-12-25 · desconocida · pedida 2026-12-04 · 2 impr.
-
-## Tanda 150
-
 - [ ] https://www.clinica529.com/en/blog/laboratorio-clinico-houston-analisis-sangre  — cambiada 2026-10-06 · descubierta sin indexar · 0 impr.
 - [ ] https://www.clinica529.com/en/services/anticonceptivos  — cambiada 2026-12-25 · descubierta sin indexar · pedida 2026-10-26 · 0 impr.
 - [ ] https://www.clinica529.com/en/services/farmacia  — cambiada 2026-12-25 · descubierta sin indexar · pedida 2026-12-11 · 0 impr.
@@ -394,3 +379,16 @@ Español antes que inglés y, a igualdad, más impresiones primero. Las indexada
 - [x] https://www.clinica529.com/services/alergias  — cambiada 2026-12-25 · rastreada 2026-12-07 · indexada · pedida 2026-12-04 · 53 impr.
 - [x] https://www.clinica529.com/services/examen-alcohol-drogas  — cambiada 2026-12-25 · descubierta sin indexar · pedida 2026-10-13 · 49 impr.
 - [x] https://www.clinica529.com/services/ultrasonido  — cambiada 2026-12-25 · descubierta sin indexar · pedida 2026-12-03 · 47 impr.
+
+## Tanda 146 — cambios del 2026-12-28 (devueltas por error de GSC el 27/12)  📨 ENVIADA 28/12/2026  ✅ PEDIDA 28/12/2026
+
+- [x] https://www.clinica529.com/blog/dejar-fumar-vapear-ano-nuevo-cambios-cuerpo  — post nuevo 2026-12-28 (blog semanal)
+- [x] https://www.clinica529.com/en/blog/dejar-fumar-vapear-ano-nuevo-cambios-cuerpo  — post nuevo 2026-12-28 (blog semanal)
+- [x] https://www.clinica529.com/services/vacunas  — cambiada 2026-12-28
+- [x] https://www.clinica529.com/services/curacion-heridas  — cambiada 2026-12-25 · rastreada 2026-07-20 · rastreada sin indexar · 32 impr.
+- [x] https://www.clinica529.com/services/prueba-strep  — cambiada 2026-12-25 · rastreada 2026-11-24 · indexada · pedida 2026-12-06 · 31 impr.
+- [x] https://www.clinica529.com/services/prueba-tuberculosis  — cambiada 2026-12-25 · rastreada 2026-11-24 · indexada · 25 impr.
+- [x] https://www.clinica529.com/services/unas-encarnadas  — cambiada 2026-12-25 · rastreada 2026-10-28 · indexada · pedida 2026-12-03 · 25 impr.
+- [x] https://www.clinica529.com/services/cirugias-menores  — cambiada 2026-12-25 · desconocida · pedida 2026-12-04 · 23 impr.
+- [x] https://www.clinica529.com/services/examen-heces  — cambiada 2026-12-25 · descubierta sin indexar · pedida 2026-10-19 · 11 impr.
+- [x] https://www.clinica529.com/services/farmacia  — cambiada 2026-12-25 · rastreada 2026-10-28 · indexada · pedida 2026-12-11 · 8 impr.
