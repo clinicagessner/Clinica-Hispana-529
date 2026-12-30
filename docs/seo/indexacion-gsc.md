@@ -13,18 +13,18 @@ Español antes que inglés y, a igualdad, más impresiones primero. Las indexada
 7 no indexadas pedidas hace menos de 14 días quedan fuera hasta que se cumpla el plazo (la primera vuelve el 2027-01-10).
 <!-- /tandas:auto -->
 
-## Tanda 151 — cambios del 2026-12-28 (devueltas de la tanda enviada el 28/12 para dejar sitio al post nuevo)  📨 ENVIADA 30/12/2026
+## Tanda 151 — cambios del 2026-12-28 (devueltas de la tanda enviada el 28/12 para dejar sitio al post nuevo)  📨 ENVIADA 30/12/2026  ✅ PEDIDA 30/12/2026
 
-- [ ] https://www.clinica529.com/services/examenes-inmigracion  — cambiada 2026-12-28
-- [ ] https://www.clinica529.com/services/suturas-heridas  — cambiada 2026-12-28
-- [ ] https://www.clinica529.com/en  — cambiada 2026-12-28 · rastreada 2026-12-26 · indexada · pedida 2026-12-26 · 5031 impr.
-- [ ] https://www.clinica529.com/en/services/condiciones-cronicas  — cambiada 2026-12-25 · rastreada 2026-10-16 · indexada · pedida 2026-11-28 · 30 impr.
-- [ ] https://www.clinica529.com/en/services/examen-heces  — cambiada 2026-12-25 · descubierta sin indexar · pedida 2026-10-19 · 30 impr.
-- [ ] https://www.clinica529.com/en/services/examenes-inmigracion  — cambiada 2026-12-25 · rastreada 2026-12-15 · indexada · pedida 2026-11-28 · 28 impr.
-- [ ] https://www.clinica529.com/en/services/prueba-tuberculosis  — cambiada 2026-12-25 · desconocida · 16 impr.
-- [ ] https://www.clinica529.com/en/services/examen-alcohol-drogas  — cambiada 2026-12-25 · rastreada 2026-10-09 · indexada · 12 impr.
-- [ ] https://www.clinica529.com/en/services/enfermedades-respiratorias  — cambiada 2026-12-25 · rastreada 2026-10-30 · indexada · pedida 2026-11-28 · 10 impr.
-- [ ] https://www.clinica529.com/en/services/unas-encarnadas  — cambiada 2026-12-25 · desconocida · pedida 2026-12-03 · 10 impr.
+- [x] https://www.clinica529.com/services/examenes-inmigracion  — cambiada 2026-12-28
+- [x] https://www.clinica529.com/services/suturas-heridas  — cambiada 2026-12-28
+- [x] https://www.clinica529.com/en  — cambiada 2026-12-28 · rastreada 2026-12-26 · indexada · pedida 2026-12-26 · 5031 impr.
+- [x] https://www.clinica529.com/en/services/condiciones-cronicas  — cambiada 2026-12-25 · rastreada 2026-10-16 · indexada · pedida 2026-11-28 · 30 impr.
+- [x] https://www.clinica529.com/en/services/examen-heces  — cambiada 2026-12-25 · descubierta sin indexar · pedida 2026-10-19 · 30 impr.
+- [x] https://www.clinica529.com/en/services/examenes-inmigracion  — cambiada 2026-12-25 · rastreada 2026-12-15 · indexada · pedida 2026-11-28 · 28 impr.
+- [x] https://www.clinica529.com/en/services/prueba-tuberculosis  — cambiada 2026-12-25 · desconocida · 16 impr.
+- [x] https://www.clinica529.com/en/services/examen-alcohol-drogas  — cambiada 2026-12-25 · rastreada 2026-10-09 · indexada · 12 impr.
+- [x] https://www.clinica529.com/en/services/enfermedades-respiratorias  — cambiada 2026-12-25 · rastreada 2026-10-30 · indexada · pedida 2026-11-28 · 10 impr.
+- [x] https://www.clinica529.com/en/services/unas-encarnadas  — cambiada 2026-12-25 · desconocida · pedida 2026-12-03 · 10 impr.
 
 ## Tanda 152
 
