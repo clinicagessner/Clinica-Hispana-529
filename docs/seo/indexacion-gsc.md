@@ -13,18 +13,18 @@ Español antes que inglés y, a igualdad, más impresiones primero. Las indexada
 12 no indexadas pedidas hace menos de 14 días quedan fuera hasta que se cumpla el plazo (la primera vuelve el 2027-01-10).
 <!-- /tandas:auto -->
 
-## Tanda 152  📨 ENVIADA 31/12/2026
+## Tanda 152  📨 ENVIADA 31/12/2026  ✅ PEDIDA 31/12/2026
 
-- [ ] https://www.clinica529.com  — cambiada 2026-12-30 · rastreada 2026-12-28 · indexada · pedida 2026-12-27 · 12741 impr.
-- [ ] https://www.clinica529.com/en/services/examen-fisico-escolar  — cambiada 2026-12-25 · rastreada 2026-11-03 · indexada · 8 impr.
-- [ ] https://www.clinica529.com/en/services/suturas-heridas  — cambiada 2026-12-25 · rastreada 2026-07-20 · rastreada sin indexar · 8 impr.
-- [ ] https://www.clinica529.com/en/services/curacion-heridas  — cambiada 2026-12-25 · rastreada 2026-10-29 · indexada · 7 impr.
-- [ ] https://www.clinica529.com/en/services/examenes-sangre  — cambiada 2026-12-25 · descubierta sin indexar · pedida 2026-11-30 · 6 impr.
-- [ ] https://www.clinica529.com/en/services/cirugias-menores  — cambiada 2026-12-25 · rastreada 2026-10-12 · indexada · pedida 2026-12-04 · 5 impr.
-- [ ] https://www.clinica529.com/en/services/enfermedades-transmision-sexual  — cambiada 2026-12-25 · descubierta sin indexar · pedida 2026-10-16 · 5 impr.
-- [ ] https://www.clinica529.com/en/services/electrocardiograma  — cambiada 2026-12-25 · rastreada 2026-12-15 · indexada · pedida 2026-12-06 · 4 impr.
-- [ ] https://www.clinica529.com/en/services/prueba-embarazo  — cambiada 2026-12-25 · rastreada 2026-09-17 · rastreada sin indexar · pedida 2026-10-25 · 4 impr.
-- [ ] https://www.clinica529.com/en/services/ultrasonido  — cambiada 2026-12-25 · descubierta sin indexar · pedida 2026-12-03 · 3 impr.
+- [x] https://www.clinica529.com  — cambiada 2026-12-30 · rastreada 2026-12-28 · indexada · pedida 2026-12-27 · 12741 impr.
+- [x] https://www.clinica529.com/en/services/examen-fisico-escolar  — cambiada 2026-12-25 · rastreada 2026-11-03 · indexada · 8 impr.
+- [x] https://www.clinica529.com/en/services/suturas-heridas  — cambiada 2026-12-25 · rastreada 2026-07-20 · rastreada sin indexar · 8 impr.
+- [x] https://www.clinica529.com/en/services/curacion-heridas  — cambiada 2026-12-25 · rastreada 2026-10-29 · indexada · 7 impr.
+- [x] https://www.clinica529.com/en/services/examenes-sangre  — cambiada 2026-12-25 · descubierta sin indexar · pedida 2026-11-30 · 6 impr.
+- [x] https://www.clinica529.com/en/services/cirugias-menores  — cambiada 2026-12-25 · rastreada 2026-10-12 · indexada · pedida 2026-12-04 · 5 impr.
+- [x] https://www.clinica529.com/en/services/enfermedades-transmision-sexual  — cambiada 2026-12-25 · descubierta sin indexar · pedida 2026-10-16 · 5 impr.
+- [x] https://www.clinica529.com/en/services/electrocardiograma  — cambiada 2026-12-25 · rastreada 2026-12-15 · indexada · pedida 2026-12-06 · 4 impr.
+- [x] https://www.clinica529.com/en/services/prueba-embarazo  — cambiada 2026-12-25 · rastreada 2026-09-17 · rastreada sin indexar · pedida 2026-10-25 · 4 impr.
+- [x] https://www.clinica529.com/en/services/ultrasonido  — cambiada 2026-12-25 · descubierta sin indexar · pedida 2026-12-03 · 3 impr.
 
 ## Tanda 154
 
