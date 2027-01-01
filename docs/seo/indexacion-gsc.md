@@ -13,14 +13,14 @@ Español antes que inglés y, a igualdad, más impresiones primero. Las indexada
 17 no indexadas pedidas hace menos de 14 días quedan fuera hasta que se cumpla el plazo (la primera vuelve el 2027-01-10).
 <!-- /tandas:auto -->
 
-## Tanda 155 — cambios del 2026-12-31 (LinkedIn en el pie)  📨 ENVIADA 01/01/2027
+## Tanda 155 — cambios del 2026-12-31 (LinkedIn en el pie)  📨 ENVIADA 01/01/2027  ✅ PEDIDA 01/01/2027
 
-- [ ] https://www.clinica529.com/  — cambiada 2026-12-31
-- [ ] https://www.clinica529.com/en  — cambiada 2026-12-31
-- [ ] https://www.clinica529.com/en/services/tiroides  — cambiada 2026-12-25 · desconocida · pedida 2026-12-04 · 2 impr.
-- [ ] https://www.clinica529.com/en/services/anticonceptivos  — cambiada 2026-12-25 · descubierta sin indexar · pedida 2026-10-26 · 0 impr.
-- [ ] https://www.clinica529.com/en/services/farmacia  — cambiada 2026-12-25 · descubierta sin indexar · pedida 2026-12-11 · 0 impr.
-- [ ] https://www.clinica529.com/en/services/prueba-strep  — cambiada 2026-12-25 · descubierta sin indexar · pedida 2026-12-06 · 0 impr.
+- [x] https://www.clinica529.com/  — cambiada 2026-12-31
+- [x] https://www.clinica529.com/en  — cambiada 2026-12-31
+- [x] https://www.clinica529.com/en/services/tiroides  — cambiada 2026-12-25 · desconocida · pedida 2026-12-04 · 2 impr.
+- [x] https://www.clinica529.com/en/services/anticonceptivos  — cambiada 2026-12-25 · descubierta sin indexar · pedida 2026-10-26 · 0 impr.
+- [x] https://www.clinica529.com/en/services/farmacia  — cambiada 2026-12-25 · descubierta sin indexar · pedida 2026-12-11 · 0 impr.
+- [x] https://www.clinica529.com/en/services/prueba-strep  — cambiada 2026-12-25 · descubierta sin indexar · pedida 2026-12-06 · 0 impr.
 
 ## Tanda 156
 
