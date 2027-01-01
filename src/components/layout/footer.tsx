@@ -57,13 +57,13 @@ export async function Footer({ phoneOverride }: FooterProps = {}) {
 
             {/* CTA Buttons */}
             <div className="flex flex-col sm:flex-row gap-3">
-              <Button asChild size="sm" className="gap-2 bg-red-primary hover:bg-red-dark">
+              <Button asChild size="sm" className="h-11 gap-2 bg-red-primary hover:bg-red-dark">
                 <a href={`tel:${phone}`} suppressHydrationWarning>
                   <Phone className="size-4" weight="fill" />
                   {t("cta.callNow")}
                 </a>
               </Button>
-              <Button asChild size="sm" variant="outline" className="gap-2 bg-white/10 border-white/50 text-white hover:bg-white hover:text-slate-dark hover:border-white">
+              <Button asChild size="sm" variant="outline" className="h-11 gap-2 bg-white/10 border-white/50 text-white hover:bg-white hover:text-slate-dark hover:border-white">
                 <a href={CONTACT_INFO.googleMapsUrl} target="_blank" rel="noopener noreferrer">
                   <MapPin className="size-4" weight="fill" />
                   {t("cta.getDirections")}
