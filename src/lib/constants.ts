@@ -40,6 +40,7 @@ export const SOCIAL_LINKS: SocialLinks = {
   x: "https://x.com/529Clinica20928",
   pinterest: "https://www.pinterest.com/clinicafamiliar529/",
   nextdoor: "https://nextdoor.com/page/clinica-hispana-familiar-529-houston-tx/",
+  linkedin: "https://www.linkedin.com/company/clinica-hispana-familiar-529/",
   yelp: "https://www.yelp.com/biz/clinica-familiar-529-no-title",
 };
 
